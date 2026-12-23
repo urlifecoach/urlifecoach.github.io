@@ -1,5 +1,357 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Not available</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<style>body{margin:0;min-height:100vh;display:grid;place-content:center;text-align:center;font:18px/1.5 system-ui,sans-serif;background:#fff;color:#16181d;padding:24px}</style></head>
-<body><p>This page is not available right now.</p>
-<script>navigator.serviceWorker?.getRegistrations().then(r=>r.forEach(x=>x.update())).catch(()=>{})</script></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>UR Life Coach</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="f/icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="UR Coach"><meta name="theme-color" content="#2347c5"><meta name="robots" content="noindex">
+<style>@font-face{font-family:Barlow;font-weight:400;src:url(f/barlow-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-02FF,U+2000-206F,U+20AC,U+2190-21FF,U+2212}
+@font-face{font-family:Barlow;font-weight:500;src:url(f/barlow-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-02FF,U+2000-206F,U+20AC,U+2190-21FF,U+2212}
+@font-face{font-family:Barlow;font-weight:600;src:url(f/barlow-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-02FF,U+2000-206F,U+20AC,U+2190-21FF,U+2212}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:600;src:url(f/barlow-semi-condensed-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-02FF,U+2000-206F,U+20AC,U+2190-21FF,U+2212}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:700;src:url(f/barlow-semi-condensed-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-02FF,U+2000-206F,U+20AC,U+2190-21FF,U+2212}
+@font-face{font-family:Cairo;font-weight:400;src:url(f/cairo-arabic-400-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Cairo;font-weight:600;src:url(f/cairo-arabic-600-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Cairo;font-weight:700;src:url(f/cairo-arabic-700-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Flags;src:url(f/flags.woff2) format("woff2");unicode-range:U+1F1E6-1F1FF}
+html{background:var(--clay)}#app{background:var(--bg)}body{padding-top:env(safe-area-inset-top)}.tabs{padding-bottom:calc(6px + env(safe-area-inset-bottom))}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111214);--ink:light-dark(#16181d,#f1f2f4);--mut:light-dark(#5b616c,#a9afba);--line:light-dark(#dfe2e8,#363a42);--soft:light-dark(color-mix(in srgb,var(--pick) 7%,#fff),color-mix(in srgb,var(--pick) 26%,#111214));--act:light-dark(var(--clay),var(--lite));--clay:#2347c5;--clay2:#193490;--lane:#5574e6;--field:#122663;--pick:#2347c5;--sun:#7ef0d0;--lite:#9db3ff;--ok:light-dark(#14694c,#6fd3ab);--bad:light-dark(#b3261e,#ff9d94)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+[data-pal=forest]{--clay:#14513d;--clay2:#0c382a;--lane:#3b8a6b;--field:#0a2b20;--pick:#14513d;--sun:#ffd447;--lite:#7fd8b4}
+[data-pal=plum]{--clay:#6d2a5c;--clay2:#4d1b41;--lane:#a5578f;--field:#34112b;--pick:#6d2a5c;--sun:#ffc7a8;--lite:#eda6d8}
+[data-pal=graphite]{--clay:#2b2f36;--clay2:#1b1e23;--lane:#626a77;--field:#14161a;--pick:#454c58;--sun:#ff8558;--lite:#c9d0dc}
+[data-pal=track]{--clay:#c4401f;--clay2:#a02f12;--lane:#e36a43;--field:#14513d;--pick:#14513d;--sun:#ffd447;--lite:#ff8a66}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Flags,Barlow,Cairo,system-ui,sans-serif;overflow-x:clip}
+#app :lang(ar),:lang(ar) body{font-family:Flags,Cairo,Barlow,sans-serif}
+#app{max-width:520px;margin:auto;min-height:100%;display:flex;flex-direction:column}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Cairo,sans-serif;font-weight:700;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:34px}h2{font-size:24px}h3{font-size:18px;line-height:1.25}p{margin:0}
+.mut{color:var(--mut);font-size:14px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{min-height:44px;border:0;background:none;cursor:pointer;border-radius:12px;padding:8px 14px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px;box-shadow:0 0 0 2px #16181d}
+.go{background:var(--clay);color:#fff;font-weight:600;font-size:17px;min-height:52px;width:100%}.go:disabled{opacity:.6}
+.alt{border:1.5px solid var(--line);font-weight:600}.lnk{color:var(--act);font-weight:600;padding-inline:4px}
+label,.lab{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+input:not([type=checkbox]):not([type=file]):not([type=range]),select,textarea{width:100%;min-height:48px;padding:10px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg)}
+textarea{min-height:84px;resize:vertical}
+.err{color:var(--bad);font-weight:600}
+.pad{padding:20px 18px 28px;display:grid;gap:18px;align-content:start;flex:1}
+.row{display:flex;gap:10px;align-items:center}.row>.f{flex:1}.wrap{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);font-weight:500}.chip[aria-pressed=true]{background:var(--pick);border-color:var(--pick);color:#fff}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.box{background:var(--soft);border-radius:16px;padding:16px;display:grid;gap:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--clay);color:#fff;padding:22px 18px 24px}.hero h1{font-size:42px;margin-top:26px}.hero p{max-width:32ch;margin-top:8px}
+.trk{display:block;width:100%;height:auto}
+.steps{display:flex;gap:5px}.steps i{height:5px;flex:1;border-radius:3px;background:var(--line)}.steps i.on{background:var(--act)}[data-pal=graphite] .go{background:var(--pick)}
+.top{background:var(--clay);color:#fff;padding:18px 18px 20px}.top .row{justify-content:space-between}
+.lap{position:relative;margin-top:14px}.lap>div{position:absolute;inset:27% 20%;display:grid;place-content:center;text-align:center}
+.lap b{font:700 46px/1 "Barlow Semi Condensed",Cairo,sans-serif}
+.day{display:grid;grid-auto-flow:column;grid-auto-columns:64px;gap:8px;overflow-x:auto;padding:3px 3px 8px}.day button{padding:8px 4px;line-height:1.2}.day b{display:block;font-size:20px}
+.task{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;text-align:start;padding:12px 4px;border-radius:0;border-bottom:1px solid var(--line)}
+.task time{font-weight:600;font-variant-numeric:tabular-nums}.task small{display:block;color:var(--mut);font-size:14px}
+.task.done .n{color:var(--mut)}.task.next{background:var(--soft);border-radius:12px;border-color:transparent;padding-inline:10px}
+.tick{width:40px;height:40px;border-radius:12px;border:2px solid var(--line);display:grid;place-items:center;overflow:hidden}.tick svg{width:22px;height:22px}.done .tick{background:var(--pick);border-color:var(--pick);color:#fff}.tick img{width:100%;height:100%;object-fit:cover}
+.tabs{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:4px 4px 6px;z-index:2}.tabs button{padding:6px 2px;font-size:13px;font-weight:500;color:var(--mut);display:grid;justify-items:center;gap:2px}.tabs svg{width:24px;height:24px}.tabs [aria-current]{color:var(--act);font-weight:600}
+svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.bar{height:12px;border-radius:6px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--pick)}
+.hist{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px;height:72px;align-items:end}.hist i{background:var(--pick);border-radius:3px;min-height:4px}.hist i.z{background:var(--line)}
+.sheet{position:fixed;inset:0;background:#0009;z-index:5;display:flex;align-items:flex-end;justify-content:center}.sheet>div{background:var(--bg);width:100%;max-width:520px;max-height:90%;overflow:auto;border-radius:20px 20px 0 0;padding:22px 18px 26px;display:grid;gap:14px}.sheet img{width:100%;max-height:46vh;object-fit:contain;border-radius:12px;background:var(--soft)}
+.file{position:relative;display:grid;place-items:center;margin:0}.file input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}.file:focus-within{outline:3px solid var(--sun)}
+.msgs{display:grid;gap:10px;align-content:end;flex:1}.msg{max-width:84%;padding:10px 14px;border-radius:16px;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--soft);justify-self:start}.msg.me{background:var(--pick);color:#fff;justify-self:end}
+.item{display:flex;gap:10px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0}
+.big{font:700 40px/1 "Barlow Semi Condensed",Cairo,sans-serif;font-variant-numeric:tabular-nums}
+.langs{position:relative}.langs select{min-height:44px;width:auto;border-color:#fff8;background:var(--clay2);color:#fff;padding:6px 10px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:end}.three label{font-size:14px}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:10px;font:700 20px/1 "Barlow Semi Condensed",Cairo,sans-serif}
+.pals{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.pals button{padding:6px 2px;font-size:13px;display:grid;gap:6px;justify-items:center;border:2px solid transparent}.pals [aria-pressed=true]{border-color:var(--act);font-weight:600}.pals i{width:100%;max-width:58px;height:34px;border-radius:9px;background:linear-gradient(90deg,var(--clay) 0 60%,var(--lane) 60% 82%,var(--sun) 82%)}
+.ph{display:grid;grid-template-columns:118px minmax(0,1fr);gap:8px}.ph>div{position:relative}.ph .sh{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border:1.5px solid var(--line);border-radius:12px;font-weight:600}.ph .sh span:first-child{font-size:22px}.ph select{position:absolute;inset:0;opacity:0;height:100%}.ph>div:focus-within .sh{outline:3px solid var(--sun);outline-offset:2px}
+.hint{font-size:14px;font-weight:600;min-height:21px;margin-top:4px}.hint.ok{color:var(--ok)}.hint button{min-height:44px;padding:0 6px;color:var(--act);font-weight:600;text-decoration:underline}
+#code{font:700 30px/1 "Barlow Semi Condensed",sans-serif;letter-spacing:.35em;text-align:center;min-height:64px}
+.open{background:var(--clay);color:#fff;min-height:100vh;min-height:100svh;padding:28px 20px 24px;display:flex;flex-direction:column;gap:18px}.open .logo{text-align:center;margin-top:auto}.open .logo .trk{width:min(250px,64vw);margin:auto}.open h1{font-size:44px}.open .logo p{margin-top:10px;font-size:18px}
+.open .two button{border:1.5px solid #fff7;min-height:50px;font-weight:600;color:#fff}.open .two [aria-pressed=true]{background:#fff;color:#16181d;border-color:#fff}
+.open .up{background:#fff;color:#16181d;font-weight:600;font-size:17px;min-height:54px;width:100%}.open .in{border:1.5px solid #fff;color:#fff;font-weight:600;font-size:17px;min-height:54px;width:100%}.open .acts{display:grid;gap:10px;margin-bottom:auto}.open .err{color:#fff;text-align:center}.open .more{color:#fff;text-decoration:underline;font-weight:500}
+#splash{position:fixed;inset:0;z-index:9;background:var(--clay);color:#fff;display:grid;place-content:center;justify-items:center;gap:14px;visibility:hidden;pointer-events:none;animation:sp 1.5s ease both}#splash b{font:700 40px/1 "Barlow Semi Condensed",Cairo,sans-serif}#splash svg{width:190px}#splash path.l{stroke-dasharray:0 200;animation:lp 1.1s ease-out both}
+@keyframes sp{0%,75%{visibility:visible;opacity:1}100%{visibility:hidden;opacity:0}}@keyframes lp{to{stroke-dasharray:100 200}}
+.vb{margin-top:8px}.vb .box{gap:10px;padding:14px}.vb .snd{width:100%;border:1.5px solid var(--act);color:var(--act);font-weight:600}.vb .good{display:flex;gap:8px;align-items:center;color:var(--ok);font-weight:600;min-height:44px}.vb .good svg{width:24px;height:24px}.vb input{font:700 24px/1 "Barlow Semi Condensed",sans-serif!important;letter-spacing:.25em;text-align:center}.vb .row .go{width:auto;flex:none;min-height:48px}
+.st{display:inline-flex;gap:8px;align-items:center;font-weight:600;padding:6px 12px;border-radius:10px;justify-self:start;background:light-dark(#fff1cc,#4a3a10);color:light-dark(#6b4700,#ffdf8f)}.st.ok{background:light-dark(#d9f3e6,#123f2e);color:light-dark(#0f5a3f,#8fe6c1)}.st.no{background:light-dark(#fde4e1,#4d1c18);color:light-dark(#8f1d16,#ffb3ab)}
+.wa{background:light-dark(#e3f4e4,#17352a);border-radius:4px 16px 16px 16px;padding:14px;display:grid;gap:12px}[dir=rtl] .wa{border-radius:16px 4px 16px 16px}.wa .row button{flex:1}.wa .yes{background:#14694c;color:#fff;font-weight:600}.wa .no{border:1.5px solid currentColor;font-weight:600}
+.lap .when{font-size:17px;font-weight:600}
+.empty{text-align:center;padding:26px 12px;display:grid;gap:8px;justify-items:center}.ava{width:112px;height:112px;border-radius:50%;background:var(--soft);display:grid;place-items:center;overflow:hidden;font:700 40px/1 "Barlow Semi Condensed",sans-serif}.ava img{width:100%;height:100%;object-fit:cover}.ava.s{width:44px;height:44px;font-size:18px;background:var(--field);color:#fff}.load{min-height:60vh;display:grid;place-content:center;text-align:center;gap:14px}
+.why{display:grid;gap:0}.why div{padding:16px 0;border-bottom:1px solid var(--line)}.why h3{font-size:22px;margin-bottom:4px}
+.toast{color-scheme:light;position:fixed;bottom:86px;left:50%;transform:translateX(-50%);background:#16181d;color:#fff;border:1px solid #454c58;padding:8px 8px 8px 16px;border-radius:12px;z-index:6;display:flex;gap:8px;align-items:center;width:max-content;max-width:92vw}.toast button{color:var(--sun);font-weight:600}
+</style>
+<main id="app"><div class="open"><div class="logo"><h1>UR Life Coach</h1><p>Say what's wrong. We'll plan what's next.</p></div></div></main>
+<div id="over"></div>
+<div id="splash" aria-hidden="true"><svg viewBox="0 0 360 256"><path d="M180 206H105A78 78 0 0 1 105 50H255A78 78 0 0 1 255 206Z" fill="var(--field)" stroke="var(--lane)" stroke-width="52"/><path class="l" d="M180 206H105A78 78 0 0 1 105 50H255A78 78 0 0 1 255 206Z" fill="none" stroke="var(--sun)" stroke-width="14" stroke-linecap="round" pathLength="100"/></svg><b>UR Life Coach</b></div>
+<script id="txt" type="text/plain">
+tag|Say what's wrong. We'll plan what's next.|قول إيه اللي تاعبك. وإحنا نخطط اللي بعده.|Dis ce qui ne va pas. On planifie la suite.|Di qué va mal. Planeamos lo que sigue.
+tag2|A personal coach for the parts of life nobody gives you a plan for.|كوتش شخصي للحاجات اللي محدش بيديك ليها خطة.|Un coach personnel pour tout ce que la vie n'explique pas.|Un coach personal para lo que nadie te enseña a planear.
+theme|Theme|الشكل|Thème|Tema
+pal_blue|Blue|أزرق|Bleu|Azul
+pal_forest|Forest|أخضر|Forêt|Bosque
+pal_plum|Plum|برقوقي|Prune|Ciruela
+pal_graphite|Graphite|رمادي|Graphite|Grafito
+pal_track|Track|تراك|Piste|Pista
+m_auto|Auto|تلقائي|Auto|Auto
+m_light|Light|فاتح|Clair|Claro
+m_dark|Dark|غامق|Sombre|Oscuro
+fn|First name|الاسم الأول|Prénom|Nombre
+mn|Middle name|اسم الأب|2e prénom|2.º nombre
+ln|Family name|اسم العيلة|Nom|Apellido
+dd|Day|اليوم|Jour|Día
+mm|Month|الشهر|Mois|Mes
+yy|Year|السنة|Année|Año
+aged|You are # years old|عندك # سنة|Tu as # ans|Tienes # años
+mailok|Looks right|شكله صح|Semble correct|Parece correcto
+mean|Did you mean|تقصد|Tu voulais dire|¿Quisiste decir
+phok|Valid number|الرقم صحيح|Numéro valide|Número válido
+country|Country code|كود الدولة|Indicatif du pays|Código de país
+ver|Check your number|أكد رقمك|Vérifie ton numéro|Verifica tu número
+verb|Enter the 6-digit code for|اكتب الكود المكون من 6 أرقام لرقم|Saisis le code à 6 chiffres pour le|Escribe el código de 6 dígitos para el
+vert|Test version: no SMS is sent. Your code is|نسخة تجريبية: مفيش رسالة بتتبعت. الكود بتاعك|Version test : aucun SMS n'est envoyé. Ton code est|Versión de prueba: no se envía SMS. Tu código es
+code|Code|الكود|Code|Código
+resend|Get a new code|هات كود جديد|Obtenir un nouveau code|Pedir otro código
+verify|Verify|أكد|Vérifier|Verificar
+verd|Verified in test|متأكد (تجربة)|Vérifié (test)|Verificado (prueba)
+e_code|That code is wrong or too old.|الكود غلط أو قديم.|Code incorrect ou expiré.|Código incorrecto o caducado.
+e_dob|Pick your full date of birth.|اختار تاريخ ميلادك كامل.|Choisis ta date de naissance complète.|Elige tu fecha de nacimiento completa.
+prob|Tell us in your own words|احكيلنا بطريقتك|Raconte avec tes mots|Cuéntalo con tus palabras
+probp|e.g. ana msh 3aref azaker w kol yom basa7a mota2akher...|مثلاً: مش عارف أذاكر وكل يوم بصحى متأخر...|ex. Je n'arrive pas à étudier et je me lève tard...|p. ej. No consigo estudiar y me levanto tarde...
+ortap|Or tap anything that sounds like you|أو دوس على اللي شبهك|Ou touche ce qui te ressemble|O toca lo que te suene
+privp|Only your coach and their supervisor read this.|الكوتش بتاعك والمشرف عليه بس اللي بيقروا ده.|Seuls ton coach et son superviseur lisent ceci.|Solo lo leen tu coach y su supervisor.
+pr_study|I can't focus or study|مش عارف أركز أو أذاكر|Je n'arrive pas à étudier|No consigo estudiar
+pr_fit|I'm tired and out of shape|تعبان ومش في لياقة|Je suis fatigué, pas en forme|Estoy cansado y sin forma
+pr_money|My money runs out|فلوسي بتخلص|Mon argent file trop vite|El dinero no me alcanza
+pr_life|Relationship or family trouble|مشاكل في علاقة أو مع الأهل|Problèmes de couple ou de famille|Problemas de pareja o familia
+pr_habit|My sleep and days are a mess|نومي ويومي ملخبطين|Mon sommeil et mes journées sont en désordre|Mi sueño y mis días son un caos
+pr_work|I need income or a direction|محتاج دخل أو اتجاه|J'ai besoin de revenus ou d'une direction|Necesito ingresos o un rumbo
+pr_pray|I keep missing prayers|الصلاة بتفوتني|Je manque des prières|Se me pasan las oraciones
+life|Relationships and life|العلاقات والحياة|Relations et vie|Relaciones y vida
+urg4|Child helpline, under 18|خط نجدة الطفل، تحت 18 سنة|Aide aux enfants, moins de 18 ans|Ayuda a menores de 18
+urg5|Women facing violence|مكتب شكاوى المرأة|Femmes victimes de violence|Mujeres que sufren violencia
+signup|Sign up|اعمل حساب|Créer un compte|Crear cuenta
+signin|Sign in|تسجيل الدخول|Se connecter|Iniciar sesión
+signout|Sign out|تسجيل الخروج|Se déconnecter|Cerrar sesión
+chl|Choose your language|اختار لغتك|Choisis ta langue|Elige tu idioma
+how|How it works|بيشتغل إزاي|Comment ça marche|Cómo funciona
+wb|Welcome back|أهلاً برجوعك|Bon retour|Hola de nuevo
+wbb|Enter your email and we will send you a code. No password needed.|اكتب إيميلك وهنبعتلك كود. مش محتاج باسورد.|Saisis ton e-mail, on t'envoie un code. Pas de mot de passe.|Escribe tu correo y te enviamos un código. Sin contraseña.
+noacc|New here? Sign up|جديد هنا؟ اعمل حساب|Nouveau ? Crée un compte|¿Eres nuevo? Crea una cuenta
+sc_email|Send code to my email|ابعت كود على إيميلي|Envoyer un code à mon e-mail|Enviar código a mi correo
+ent|Enter the code|اكتب الكود|Saisis le code|Escribe el código
+vemail|Email verified|الإيميل اتأكد|E-mail vérifié|Correo verificado
+vphone|Number verified|الرقم اتأكد|Numéro vérifié|Número verificado
+e_vmail|Verify your email with the code first.|أكد الإيميل بالكود الأول.|Vérifie d'abord ton e-mail avec le code.|Verifica primero tu correo con el código.
+bk1|You will receive a confirmation message on WhatsApp shortly at|هيوصلك رسالة تأكيد على الواتساب قريب على رقم|Tu vas bientôt recevoir un message de confirmation sur WhatsApp au|Pronto recibirás un mensaje de confirmación por WhatsApp en el
+bk2|Reply to it to confirm. Without your reply, the booking is not confirmed.|لازم ترد عليها عشان تأكد. من غير ردك، الحجز مش متأكد.|Réponds pour confirmer. Sans réponse, le rendez-vous n'est pas confirmé.|Responde para confirmar. Sin tu respuesta, la reserva no queda confirmada.
+st_w|Waiting for your confirmation|مستنيين تأكيدك|En attente de ta confirmation|Esperando tu confirmación
+st_ok|Confirmed|متأكد|Confirmé|Confirmada
+cft|Your call is confirmed|مكالمتك اتأكدت|Ton appel est confirmé|Tu llamada está confirmada
+cfb|Your coach will be with you at this time, on|الكوتش هيكون معاك في المعاد ده، على|Ton coach sera avec toi à cette heure, sur|Tu coach estará contigo a esta hora, por
+yes|Confirm|أكد|Confirmer|Confirmar
+cnl|Cancel|إلغاء|Annuler|Cancelar
+cnlc|Cancel this call|الغي المكالمة|Annuler cet appel|Cancelar esta llamada
+cnlq|Cancel this call? You can book another time.|تلغي المكالمة؟ تقدر تحجز معاد تاني.|Annuler cet appel ? Tu pourras en réserver un autre.|¿Cancelar esta llamada? Puedes reservar otra hora.
+keep|Keep it|سيبها|Le garder|Mantenerla
+acn|Code|الكود|Code|Código
+aca|Activate|فعّل|Activer|Activar
+act_t|Active until|شغال لحد|Actif jusqu'au|Activa hasta
+acr|Add another code|ضيف كود تاني|Ajouter un autre code|Añadir otro código
+e_act|That code does not work with this number, was used, or is older than 7 days.|الكود مش مطابق لرقمك، أو اتستخدم، أو عدى عليه 7 أيام.|Ce code ne marche pas avec ce numéro, a été utilisé ou a plus de 7 jours.|El código no sirve con este número, ya se usó o tiene más de 7 días.
+loading|Loading...|بيحمّل...|Chargement...|Cargando...
+offt|No connection|مفيش اتصال|Pas de connexion|Sin conexión
+offb|Check your internet and try again.|راجع النت وجرب تاني.|Vérifie ta connexion et réessaie.|Revisa tu internet e inténtalo otra vez.
+retry|Try again|جرب تاني|Réessayer|Reintentar
+sent|We sent a code to your email. It can take a minute. Check spam too.|بعتنالك كود على الإيميل. ممكن ياخد دقيقة. بص في الـ spam كمان.|Code envoyé à ton e-mail. Cela peut prendre une minute. Regarde aussi les spams.|Enviamos un código a tu correo. Puede tardar un minuto. Mira también en spam.
+phw|We confirm this number with you on WhatsApp.|هنأكد الرقم ده معاك على الواتساب.|On confirme ce numéro avec toi sur WhatsApp.|Confirmamos este número contigo por WhatsApp.
+wish|Who would you like to talk to?|تحب تتكلم مع مين؟|À qui veux-tu parler ?|¿Con quién quieres hablar?
+w_any|Anyone|أي حد|Peu importe|Cualquiera
+w_male|A man|راجل|Un homme|Un hombre
+w_female|A woman|ست|Une femme|Una mujer
+nosl|No free times on this day. Try another day.|مفيش مواعيد فاضية اليوم ده. جرب يوم تاني.|Aucun créneau ce jour-là. Essaie un autre jour.|No hay horas libres ese día. Prueba otro.
+cairo|Times are Cairo time.|المواعيد بتوقيت القاهرة.|Heures du Caire.|Horas de El Cairo.
+join|Join the call|ادخل المكالمة|Rejoindre l'appel|Unirse a la llamada
+linkl|The link shows up here before the call.|اللينك هيظهر هنا قبل المكالمة.|Le lien apparaîtra ici avant l'appel.|El enlace aparecerá aquí antes de la llamada.
+act|Thanks for talking to us|شكراً إنك اتكلمت معانا|Merci d'avoir parlé avec nous|Gracias por hablar con nosotros
+acx|If you want to go on, message our team on WhatsApp and this screen will change by itself.|لو عايز تكمل، كلم فريقنا على الواتساب والشاشة دي هتتغير لوحدها.|Pour continuer, écris à notre équipe sur WhatsApp ; cet écran changera tout seul.|Si quieres seguir, escribe a nuestro equipo por WhatsApp y esta pantalla cambiará sola.
+wpt|Waiting for payment|في انتظار الدفع|En attente du paiement|Esperando el pago
+wpb|Our payment team will message you on WhatsApp. Once it's done, they send you a code. Enter it here and your app opens.|فريق الدفع هيكلمك على الواتساب. لما تخلص هيبعتولك كود. اكتبه هنا والتطبيق يفتح.|Notre équipe te contacte sur WhatsApp. Ensuite, elle t'envoie un code. Saisis-le ici et ton appli s'ouvre.|Nuestro equipo te escribirá por WhatsApp. Después te enviará un código. Escríbelo aquí y tu app se abre.
+expt|Your subscription has ended|اشتراكك خلص|Ton abonnement est terminé|Tu suscripción terminó
+expb|Your plan and history are saved. Enter a new code to open them again.|خطتك وتاريخك محفوظين. اكتب كود جديد عشان تفتحهم تاني.|Ton plan et ton historique sont gardés. Saisis un nouveau code pour les rouvrir.|Tu plan e historial están guardados. Escribe un código nuevo para abrirlos.
+setp|Make it yours|خليه بتاعك|À ton image|Hazlo tuyo
+setb|Your coach sees this name and photo.|الكوتش هيشوف الاسم والصورة دول.|Ton coach voit ce nom et cette photo.|Tu coach ve este nombre y esta foto.
+addp|Add a photo of you|حط صورتك|Ajouter ta photo|Añadir tu foto
+chp|Change photo|غيّر الصورة|Changer la photo|Cambiar foto
+username|Username|اليوزر نيم|Nom d'utilisateur|Usuario
+nickname|What should we call you?|نناديك بإيه؟|Comment t'appeler ?|¿Cómo te llamamos?
+unh|3 to 24 letters, numbers, dots or underscores.|من 3 لـ 24 حرف إنجليزي أو رقم أو نقطة أو شرطة سفلية.|3 à 24 lettres, chiffres, points ou tirets bas.|De 3 a 24 letras, números, puntos o guiones bajos.
+enter|Open my app|افتح التطبيق|Ouvrir mon appli|Abrir mi app
+em1|Your coach is preparing your plan|الكوتش بيجهز خطتك|Ton coach prépare ton plan|Tu coach está preparando tu plan
+em1b|Your tasks and their times will show up here as soon as it's ready.|مهامك ومواعيدها هتظهر هنا أول ما تجهز.|Tes tâches et leurs horaires apparaîtront ici dès que ce sera prêt.|Tus tareas y sus horas aparecerán aquí en cuanto esté listo.
+em2|Your goals will show up here after your coach adds them.|أهدافك هتظهر هنا لما الكوتش يضيفها.|Tes objectifs apparaîtront ici quand ton coach les ajoutera.|Tus metas aparecerán aquí cuando tu coach las añada.
+em3|Your budget is empty|ميزانيتك فاضية|Ton budget est vide|Tu presupuesto está vacío
+em3b|Your coach sets it up with you, then you can log what you spend.|الكوتش هيظبطها معاك، وبعدها تسجل مصاريفك.|Ton coach le prépare avec toi, puis tu notes tes dépenses.|Tu coach lo prepara contigo y luego anotas tus gastos.
+askc|Want to change something? Tell your coach.|عايز تغيّر حاجة؟ قول للكوتش.|Envie de changer quelque chose ? Dis-le à ton coach.|¿Quieres cambiar algo? Díselo a tu coach.
+yourc|Your coach|الكوتش بتاعك|Ton coach|Tu coach
+nocall|No call booked.|مفيش مكالمة محجوزة.|Aucun appel réservé.|Ninguna llamada reservada.
+twoc|You have 2 calls a month.|ليك مكالمتين في الشهر.|Tu as 2 appels par mois.|Tienes 2 llamadas al mes.
+nomsg|No messages yet. Say hi.|مفيش رسايل لسه. ابعت أول واحدة.|Pas encore de message. Dis bonjour.|Aún no hay mensajes. Saluda.
+night|Going to sleep|هنام|Je vais dormir|Me voy a dormir
+nightok|Good night. Checked in at|تصبح على خير. سجلت الساعة|Bonne nuit. Pointé à|Buenas noches. Registrado a las
+hidep|Hide prayers|اخفي الصلوات|Masquer les prières|Ocultar oraciones
+showp|Show prayers|اظهر الصلوات|Afficher les prières|Mostrar oraciones
+cfa|Is this time still good for you?|المعاد ده لسه مناسبك؟|Ce créneau te convient toujours ?|¿Te sigue viniendo bien esta hora?
+cfd|Done. You can close this page.|تمام. تقدر تقفل الصفحة.|C'est fait. Tu peux fermer cette page.|Listo. Puedes cerrar esta página.
+cfx|This link does not work any more.|اللينك ده مبقاش شغال.|Ce lien ne fonctionne plus.|Este enlace ya no funciona.
+cfn|This call was cancelled.|المكالمة دي اتلغت.|Cet appel a été annulé.|Esta llamada se canceló.
+e_closed|UR Life Coach is not open yet.|UR Life Coach لسه ما فتحش.|UR Life Coach n'est pas encore ouvert.|UR Life Coach aún no está abierto.
+e_net|Could not reach the server. Try again.|مش قادرين نوصل للسيرفر. جرب تاني.|Serveur injoignable. Réessaie.|No se pudo conectar. Inténtalo otra vez.
+e_wait|Too many tries. Wait a little, then try again.|محاولات كتير. استنى شوية وجرب تاني.|Trop d'essais. Attends un peu.|Demasiados intentos. Espera un poco.
+e_noacc|No account with this email. Sign up first.|مفيش حساب بالإيميل ده. اعمل حساب الأول.|Aucun compte avec cet e-mail. Inscris-toi.|No hay cuenta con este correo. Regístrate.
+e_ptaken|This number already has an account.|الرقم ده عليه حساب قبل كده.|Ce numéro a déjà un compte.|Este número ya tiene una cuenta.
+e_utaken|This username is taken.|اليوزر نيم ده مأخوذ.|Ce nom d'utilisateur est pris.|Este usuario ya existe.
+e_uname|Check the username.|راجع اليوزر نيم.|Vérifie le nom d'utilisateur.|Revisa el usuario.
+e_gone|That time was just taken. Pick another.|المعاد ده اتاخد حالاً. اختار غيره.|Ce créneau vient d'être pris. Choisis-en un autre.|Esa hora se acaba de ocupar. Elige otra.
+e_two|You already used your 2 calls this month.|استخدمت المكالمتين بتوع الشهر ده.|Tu as déjà utilisé tes 2 appels ce mois-ci.|Ya usaste tus 2 llamadas de este mes.
+language|Language|اللغة|Langue|Idioma
+h1|Get it off your chest|طلّع اللي جواك|Vide ton sac|Desahógate
+h1b|Exams, money, your health, a fight at home, a breakup, or no idea what's next. Tell a coach on a private call.|امتحانات، فلوس، صحتك، خناقة في البيت، انفصال، أو مش عارف رايح فين. احكي للكوتش في مكالمة خاصة.|Examens, argent, santé, dispute à la maison, rupture ou aucune idée de la suite. Parles-en à un coach en privé.|Exámenes, dinero, salud, una pelea en casa, una ruptura o no saber qué sigue. Cuéntaselo a un coach en privado.
+h2|Wake up knowing what to do|اصحى وإنت عارف هتعمل إيه|Réveille-toi en sachant quoi faire|Despierta sabiendo qué hacer
+h2b|Your problem becomes a few small steps, each with a time that fits your real day.|مشكلتك تبقى خطوات صغيرة، كل خطوة ليها وقت يناسب يومك.|Ton problème devient quelques petites étapes, à des heures qui te conviennent.|Tu problema se convierte en pasos pequeños, con horas que encajan en tu día.
+h3|No more "I'll do it tomorrow"|مفيش «هعملها بكرة» تاني|Fini le « je le ferai demain »|Se acabó el «mañana lo hago»
+h3b|Snap a photo when it's done, close your lap and keep your streak alive.|صوّر لما تخلص، كمّل اللفة، وحافظ على أيامك ورا بعض.|Prends une photo quand c'est fait, boucle ton tour et garde ta série.|Haz una foto al terminar, completa tu vuelta y mantén tu racha.
+next|Continue|كمّل|Continuer|Continuar
+back|Back|رجوع|Retour|Atrás
+acc|Create your account|اعمل حسابك|Crée ton compte|Crea tu cuenta
+name|Name|الاسم|Nom|Nombre
+email|Email|الإيميل|E-mail|Correo electrónico
+phone|Phone number|رقم الموبايل|Numéro de téléphone|Número de teléfono
+dob|Date of birth|تاريخ الميلاد|Date de naissance|Fecha de nacimiento
+gender|Gender|النوع|Genre|Género
+male|Male|ذكر|Homme|Hombre
+female|Female|أنثى|Femme|Mujer
+other|Other|آخر|Autre|Otro
+priv|Private: only your coaching team can see this.|خصوصي: فريق الكوتشينج بتاعك بس اللي بيشوف ده.|Privé : seule ton équipe de coaching y a accès.|Privado: solo tu equipo de coaching puede verlo.
+who|What do you do now?|إنت بتعمل إيه دلوقتي؟|Que fais-tu en ce moment ?|¿Qué haces ahora?
+uni|University student|طالب جامعة|Étudiant|Universitario
+adult|Graduate or working|خريج أو بتشتغل|Diplômé ou en activité|Graduado o trabajando
+f_school|School name|اسم المدرسة|Nom de l'école|Nombre del colegio
+f_uni|University name|اسم الجامعة|Nom de l'université|Nombre de la universidad
+f_adult|Your field of work|مجال شغلك|Ton domaine|Tu campo de trabajo
+major|What do you study?|بتدرس إيه؟|Qu'étudies-tu ?|¿Qué estudias?
+gphone|Their phone number|رقم موبايله|Son numéro de téléphone|Su número de teléfono
+areas|What's been hard lately?|إيه اللي تاعبك الفترة دي؟|Qu'est-ce qui est difficile en ce moment ?|¿Qué te cuesta últimamente?
+areasb|Write it the way you'd tell a friend: Franco, English, العربية, français, any language.|اكتب كأنك بتحكي لصاحبك: عربي، فرانكو، English، أي لغة.|Écris comme à un ami : français, English, العربية, Franco, n'importe quelle langue.|Escríbelo como a un amigo: español, English, العربية, Franco, cualquier idioma.
+study|Studies|المذاكرة|Études|Estudios
+fit|Gym and health|الجيم والصحة|Sport et santé|Gimnasio y salud
+pray|Prayers|الصلاة|Prières|Oraciones
+money|Money|الفلوس|Argent|Dinero
+work|Side income|شغل جانبي|Revenu d'appoint|Ingresos extra
+habit|Daily routine|الروتين اليومي|Routine|Rutina diaria
+week|This week|الأسبوع ده|Cette semaine|Esta semana
+month|This month|الشهر ده|Ce mois-ci|Este mes
+year|This year|السنة دي|Cette année|Este año
+dayq|How does your day look?|يومك ماشي إزاي؟|À quoi ressemble ta journée ?|¿Cómo es tu día?
+wake|Wake up|بتصحى|Réveil|Me despierto
+sleep|Go to sleep|بتنام|Coucher|Me duermo
+bs|Classes or work start|بداية الدراسة أو الشغل|Début des cours ou du travail|Empiezan clases o trabajo
+be|Classes or work end|نهاية الدراسة أو الشغل|Fin des cours ou du travail|Terminan clases o trabajo
+book|Book your first call|احجز أول مكالمة|Réserve ton premier appel|Reserva tu primera llamada
+bookb|30 minutes with your coach, free. Tell them what's going on.|نص ساعة مع الكوتش، مجاناً. احكيله اللي بيحصل.|30 minutes avec ton coach, gratuites. Raconte-lui ce qui se passe.|30 minutos con tu coach, gratis. Cuéntale qué pasa.
+pday|Day|اليوم|Jour|Día
+ptime|Time|الوقت|Heure|Hora
+papp|Call on|المكالمة على|Appel via|Llamada por
+confirm|Confirm booking|أكد الحجز|Confirmer|Confirmar reserva
+booked|Your call is booked|مكالمتك اتحجزت|Ton appel est réservé|Tu llamada está reservada
+bring|Before the call, think about one thing you keep putting off.|قبل المكالمة، فكر في حاجة واحدة بتأجلها دايماً.|Avant l'appel, pense à une chose que tu remets toujours.|Antes de la llamada, piensa en algo que siempre pospones.
+resch|Change time|غيّر المعاد|Changer l'heure|Cambiar hora
+q1|What have you already tried?|جربت إيه قبل كده؟|Qu'as-tu déjà essayé ?|¿Qué has probado ya?
+q2|What would a good day look like?|اليوم الحلو بالنسبالك شكله إيه؟|À quoi ressemble une bonne journée ?|¿Cómo sería un buen día?
+q3|What should your coach be strict about?|عايز الكوتش يكون شديد معاك في إيه؟|Sur quoi ton coach doit-il être strict ?|¿En qué debe ser estricto tu coach?
+ready|Your daily plan|خطتك اليومية|Ton plan quotidien|Tu plan diario
+good|Looks good, start|تمام، يلا نبدأ|C'est bon, on y va|Perfecto, empezar
+hi|Hi|أهلاً|Salut|Hola
+today|Today|النهارده|Aujourd'hui|Hoy
+plan|Plan|الخطة|Plan|Plan
+coach|Coach|الكوتش|Coach|Coach
+me|Me|أنا|Moi|Yo
+awake|I'm awake, check in|صحيت، سجّل حضوري|Je suis réveillé, pointer|Ya desperté, registrar
+awakeok|Checked in at|سجلت حضورك الساعة|Pointé à|Registrado a las
+donen|done today|خلصوا النهارده|faites aujourd'hui|hechas hoy
+streak|day streak|يوم ورا بعض|jours de suite|días seguidos
+rule|A day counts when you finish 60% of it.|اليوم بيتحسب لما تخلص 60% منه.|Un jour compte dès 60 % terminés.|Un día cuenta al completar el 60 %.
+alld|Full lap. Day complete.|لفة كاملة. اليوم خلص.|Tour complet. Journée terminée.|Vuelta completa. Día terminado.
+nextt|Next|اللي جاي|Suivant|Siguiente
+needp|Photo needed|محتاجة صورة|Photo requise|Requiere foto
+nophoto|No photo, just tick it|من غير صورة، علّم بس|Sans photo, coche simplement|Sin foto, solo márcala
+photo|Take or choose a photo|صوّر أو اختار صورة|Prendre ou choisir une photo|Hacer o elegir una foto
+skipp|Mark done without a photo|علّم إنها خلصت من غير صورة|Marquer fait sans photo|Marcar sin foto
+hint_study|Your open book or screen.|الكتاب أو الشاشة قدامك.|Ton livre ouvert ou ton écran.|Tu libro abierto o tu pantalla.
+hint_pray|Just your prayer mat. No people in the picture.|سجادة الصلاة بس. من غير أشخاص في الصورة.|Seulement ton tapis de prière. Personne sur la photo.|Solo tu alfombra de oración. Sin personas.
+hint_fit|The equipment or the place, not your body.|الأجهزة أو المكان، مش جسمك.|L'équipement ou le lieu, pas ton corps.|El equipo o el lugar, no tu cuerpo.
+hint_x|A quick photo that shows it is done.|صورة سريعة تبين إنها خلصت.|Une photo rapide qui montre que c'est fait.|Una foto rápida que muestre que está hecho.
+undo|Undo|تراجع|Annuler|Deshacer
+close|Close|اقفل|Fermer|Cerrar
+notdone|Mark as not done|علّم إنها لسه|Marquer non fait|Marcar como no hecha
+bad|That photo could not be opened. Try a JPG or PNG.|الصورة مش بتفتح. جرب JPG أو PNG.|Photo illisible. Essaie un JPG ou PNG.|No se pudo abrir la foto. Prueba JPG o PNG.
+goals|Goals|الأهداف|Objectifs|Metas
+tasks|Daily tasks|المهام اليومية|Tâches quotidiennes|Tareas diarias
+task|Task|المهمة|Tâche|Tarea
+area|Area|المجال|Domaine|Área
+save|Save|احفظ|Enregistrer|Guardar
+del|Delete|امسح|Supprimer|Eliminar
+last14|Last 14 days|آخر 14 يوم|14 derniers jours|Últimos 14 días
+prayt|Prayer times are for Cairo.|مواقيت الصلاة لمدينة القاهرة.|Horaires de prière du Caire.|Horarios de oración de El Cairo.
+income|Money for the month (EGP)|فلوس الشهر (جنيه)|Budget du mois (EGP)|Dinero del mes (EGP)
+split|How to split it|تقسيمها|Répartition|Cómo repartirlo
+needs|Needs|أساسيات|Besoins|Necesidades
+wants|Wants|كماليات|Envies|Gustos
+savings|Savings|ادخار|Épargne|Ahorro
+left|left to spend today|تقدر تصرفهم النهارده|à dépenser aujourd'hui|para gastar hoy
+over|over budget this month|فوق ميزانية الشهر|au-dessus du budget ce mois-ci|por encima del presupuesto
+spend|Add spending|ضيف مصروف|Ajouter une dépense|Añadir gasto
+amt|Amount (EGP)|المبلغ (جنيه)|Montant (EGP)|Importe (EGP)
+what|What for?|على إيه؟|Pour quoi ?|¿En qué?
+add|Add|ضيف|Ajouter|Añadir
+spent|Spent this month|مصاريف الشهر ده|Dépensé ce mois-ci|Gastado este mes
+of|of|من|sur|de
+ncall|Next call|المكالمة الجاية|Prochain appel|Próxima llamada
+bookn|Book the next call|احجز المكالمة الجاية|Réserver le prochain appel|Reservar la próxima llamada
+chat|Message your coach|كلم الكوتش|Écris à ton coach|Escribe a tu coach
+chatb|Your coach replies here. For anything urgent, use Urgent help below.|الكوتش بيرد هنا. لأي حاجة عاجلة استخدم «مساعدة عاجلة» تحت.|Ton coach répond ici. En cas d'urgence, utilise Aide urgente ci-dessous.|Tu coach responde aquí. Si es urgente, usa Ayuda urgente abajo.
+typ|Write a message|اكتب رسالة|Écris un message|Escribe un mensaje
+send|Send|ابعت|Envoyer|Enviar
+urg|Urgent help|مساعدة عاجلة|Aide urgente|Ayuda urgente
+urgb|If you might hurt yourself or are in danger, contact a person now. In Egypt:|لو ممكن تأذي نفسك أو في خطر، كلم حد دلوقتي. في مصر:|Si tu risques de te faire du mal ou es en danger, contacte quelqu'un maintenant. En Égypte :|Si podrías hacerte daño o estás en peligro, contacta con alguien ahora. En Egipto:
+urg1|Mental health support, 24 hours|الدعم النفسي، 24 ساعة|Soutien psychologique, 24 h/24|Apoyo psicológico, 24 horas
+urg2|Ambulance|الإسعاف|Ambulance|Ambulancia
+urg3|You can also call someone you trust and ask them to stay with you.|ممكن كمان تكلم حد بتثق فيه وتطلب منه يفضل معاك.|Tu peux aussi appeler un proche et lui demander de rester avec toi.|También puedes llamar a alguien de confianza y pedirle que se quede contigo.
+plus|Plus|بلس|Plus|Plus
+data|Your data|بياناتك|Tes données|Tus datos
+datab|Your information is kept on our server and only your coaching team can open it. Task photos are private.|بياناتك محفوظة على السيرفر بتاعنا وفريق الكوتشينج بس اللي بيفتحها. صور المهام خصوصية.|Tes informations sont sur notre serveur et seule ton équipe de coaching y accède. Les photos sont privées.|Tu información está en nuestro servidor y solo tu equipo de coaching puede abrirla. Las fotos son privadas.
+wipe|Delete my account|امسح حسابي|Supprimer mon compte|Eliminar mi cuenta
+wipeq|Delete your account, plan and photos? This cannot be undone.|تمسح حسابك وخطتك وصورك؟ مش هتقدر ترجعهم.|Supprimer ton compte, ton plan et tes photos ? C'est définitif.|¿Borrar tu cuenta, plan y fotos? No se puede deshacer.
+p_f|Fajr|الفجر|Fajr|Fajr
+p_d|Dhuhr|الظهر|Dhuhr|Dhuhr
+p_a|Asr|العصر|Asr|Asr
+p_m|Maghrib|المغرب|Maghrib|Magreb
+p_i|Isha|العشاء|Isha|Isha
+e_req|Please fill in every field.|املأ كل الخانات من فضلك.|Remplis tous les champs.|Rellena todos los campos.
+e_mail|Check your email address.|راجع الإيميل.|Vérifie ton e-mail.|Revisa tu correo.
+e_phone|That number is not valid for this country.|الرقم مش صحيح للدولة دي.|Numéro invalide pour ce pays.|Ese número no es válido en este país.
+e_age|You need to be 18 or older to join.|لازم تكون 18 سنة أو أكبر عشان تشترك.|Tu dois avoir au moins 18 ans.|Debes tener al menos 18 años.
+e_area|Write a few words, or tap one that sounds like you.|اكتب كلمتين، أو دوس على حاجة شبهك.|Écris quelques mots ou touche une proposition.|Escribe algo o toca una opción.
+e_slot|Pick a day and a time.|اختار يوم ووقت.|Choisis un jour et une heure.|Elige un día y una hora.
+</script>
+<script src="app.js"></script>
+<script src="native.js"></script>
+</body>
+</html>
