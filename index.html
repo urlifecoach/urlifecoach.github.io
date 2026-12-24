@@ -13,7 +13,9 @@
 @font-face{font-family:Cairo;font-weight:600;src:url(f/cairo-arabic-600-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
 @font-face{font-family:Cairo;font-weight:700;src:url(f/cairo-arabic-700-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
 @font-face{font-family:Flags;src:url(f/flags.woff2) format("woff2");unicode-range:U+1F1E6-1F1FF}
-html{background:var(--clay)}#app{background:var(--bg)}body{padding-top:env(safe-area-inset-top)}.tabs{padding-bottom:calc(6px + env(safe-area-inset-bottom))}</style>
+html{background:var(--under,var(--clay))}#app{background:var(--bg)}body{padding-top:env(safe-area-inset-top)}.tabs{padding-bottom:calc(6px + env(safe-area-inset-bottom))}
+/* iPhone home-screen apps: 100% and svh come up short by the status bar (WebKit 301108), which lifted the tab bar. 100vh is the real height. */
+@media (display-mode:standalone){html,body{height:100vh}}</style>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#111214);--ink:light-dark(#16181d,#f1f2f4);--mut:light-dark(#5b616c,#a9afba);--line:light-dark(#dfe2e8,#363a42);--soft:light-dark(color-mix(in srgb,var(--pick) 7%,#fff),color-mix(in srgb,var(--pick) 26%,#111214));--act:light-dark(var(--clay),var(--lite));--clay:#2347c5;--clay2:#193490;--lane:#5574e6;--field:#122663;--pick:#2347c5;--sun:#7ef0d0;--lite:#9db3ff;--ok:light-dark(#14694c,#6fd3ab);--bad:light-dark(#b3261e,#ff9d94)}
@@ -87,7 +89,7 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-l
 .chk{display:grid;grid-template-columns:26px minmax(0,1fr);gap:12px;align-items:start;font-weight:400;margin:0;cursor:pointer}.chk input{width:26px;height:26px;margin:0;accent-color:var(--pick)}
 .cc{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center;width:100%;text-align:start;padding:0}.cc .ava{width:64px;height:64px;font-size:26px}.cc span{color:var(--act);font-weight:600}
 .msg small{display:block;font-size:12px;opacity:.75;margin-top:2px}.chatbar{position:sticky;bottom:66px;background:var(--bg);padding:8px 0;z-index:1}.tabs button{position:relative}.tabs .dotn{position:absolute;top:4px;inset-inline-start:calc(50% + 8px);width:11px;height:11px;border-radius:50%;background:var(--bad);border:2px solid var(--bg)}
-body{background:var(--strip,var(--bg))}.ol{text-align:center;font-weight:600;margin-bottom:8px}.open{gap:min(18px,2vh);padding:min(24px,2.6vh) 20px calc(14px + env(safe-area-inset-bottom));min-height:calc(100svh - env(safe-area-inset-top))}.open .logo .trk{width:min(220px,56vw,24vh)}.open h1{font-size:min(44px,5.4vh)}.open .logo p{margin-top:6px;font-size:17px}.open .two{gap:8px}.open .two button{min-height:46px}.open .acts{gap:8px;margin-bottom:0;margin-top:auto}.open .up,.open .in{min-height:50px}.open .pals button{color:#fff}.open .pals [aria-pressed=true]{border-color:#fff}.open .pals i{border:1.5px solid #fff9;height:30px}
+body{background:var(--strip,var(--bg))}.ol{text-align:center;font-weight:600;margin-bottom:8px}.open{gap:min(18px,2vh);padding:min(24px,2.6vh) 20px calc(14px + env(safe-area-inset-bottom));min-height:calc(100svh - env(safe-area-inset-top))}@media (display-mode:standalone){.open{min-height:calc(100vh - env(safe-area-inset-top))}}.open .logo .trk{width:min(220px,56vw,24vh)}.open h1{font-size:min(44px,5.4vh)}.open .logo p{margin-top:6px;font-size:17px}.open .two{gap:8px}.open .two button{min-height:46px}.open .acts{gap:8px;margin-bottom:0;margin-top:auto}.open .up,.open .in{min-height:50px}.open .pals button{color:#fff}.open .pals [aria-pressed=true]{border-color:#fff}.open .pals i{border:1.5px solid #fff9;height:30px}
 .page{flex:1;display:flex;flex-direction:column}.pbar{position:sticky;top:env(safe-area-inset-top);background:var(--bg);z-index:2;padding:6px 8px}.pbar button{display:flex;align-items:center;gap:4px;font-weight:600;color:var(--act);padding:8px 10px}.pbar svg{width:24px;height:24px}[dir=rtl] .pbar svg,[dir=rtl] .nav svg{transform:scaleX(-1)}.page .pad{padding-top:6px}.page section{display:grid;gap:4px}.page section p{font-size:17px}
 .nav{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:54px;padding:8px 0;border-radius:0;border-bottom:1px solid var(--line);font-weight:600;font-size:17px;text-align:start}.nav svg{width:22px;height:22px;color:var(--mut)}
 .page.in{animation:pin .28s ease-out}.back{animation:pbk .24s ease-out}[dir=rtl] .page.in{animation-name:pbk}[dir=rtl] .back{animation-name:pin}@keyframes pin{from{transform:translateX(60%);opacity:.3}}@keyframes pbk{from{transform:translateX(-40%);opacity:.3}}
@@ -498,7 +500,7 @@ e_age|You need to be 13 or older to join.|لازم تكون 13 سنة أو أك�
 e_area|Write a few words, or tap one that sounds like you.|اكتب كلمتين، أو دوس على حاجة شبهك.|Écris quelques mots ou touche une proposition.|Escribe algo o toca una opción.
 e_slot|Pick a day and a time.|اختار يوم ووقت.|Choisis un jour et une heure.|Elige un día y una hora.
 </script>
-<script src="app.js?v=11"></script>
+<script src="app.js?v=12"></script>
 <script src="native.js"></script>
 </body>
 </html>
