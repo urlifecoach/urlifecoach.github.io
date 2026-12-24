@@ -83,6 +83,11 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-l
 .vb{margin-top:8px}.vb .box{gap:10px;padding:14px}.vb .snd{width:100%;border:1.5px solid var(--act);color:var(--act);font-weight:600}.vb .good{display:flex;gap:8px;align-items:center;color:var(--ok);font-weight:600;min-height:44px}.vb .good svg{width:24px;height:24px}.vb input{font:700 24px/1 "Barlow Semi Condensed",sans-serif!important;letter-spacing:.25em;text-align:center}.vb .row .go{width:auto;flex:none;min-height:48px}
 .st{display:inline-flex;gap:8px;align-items:center;font-weight:600;padding:6px 12px;border-radius:10px;justify-self:start;background:light-dark(#fff1cc,#4a3a10);color:light-dark(#6b4700,#ffdf8f)}.st.ok{background:light-dark(#d9f3e6,#123f2e);color:light-dark(#0f5a3f,#8fe6c1)}.st.no{background:light-dark(#fde4e1,#4d1c18);color:light-dark(#8f1d16,#ffb3ab)}
 .wa{background:light-dark(#e3f4e4,#17352a);border-radius:4px 16px 16px 16px;padding:14px;display:grid;gap:12px}[dir=rtl] .wa{border-radius:16px 4px 16px 16px}.wa .row button{flex:1}.wa .yes{background:#14694c;color:#fff;font-weight:600}.wa .no{border:1.5px solid currentColor;font-weight:600}
+.plan{display:grid;gap:10px;width:100%;text-align:start;border:2px solid var(--line);border-radius:16px;padding:16px;font-weight:400}.plan[aria-pressed=true]{border-color:var(--act);background:var(--soft)}.plan .nm{display:flex;justify-content:space-between;align-items:center;font:700 26px/1 "Barlow Semi Condensed",Cairo,sans-serif}.plan .nm i{width:26px;height:26px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;color:#fff}.plan[aria-pressed=true] .nm i{background:var(--pick);border-color:var(--pick)}.plan .nm svg{width:16px;height:16px;stroke-width:3}.plan .pr b{font:700 30px/1 "Barlow Semi Condensed",Cairo,sans-serif}.plan s{color:var(--mut)}.plan ul{margin:0;padding:0;list-style:none;display:grid;gap:4px}.plan li{display:flex;gap:8px}.plan li svg{width:18px;height:24px;flex:none;color:var(--ok)}
+.chk{display:grid;grid-template-columns:26px minmax(0,1fr);gap:12px;align-items:start;font-weight:400;margin:0;cursor:pointer}.chk input{width:26px;height:26px;margin:0;accent-color:var(--pick)}
+.cc{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center;width:100%;text-align:start;padding:0}.cc .ava{width:64px;height:64px;font-size:26px}.cc span{color:var(--act);font-weight:600}
+.msg small{display:block;font-size:12px;opacity:.75;margin-top:2px}.chatbar{position:sticky;bottom:66px;background:var(--bg);padding:8px 0;z-index:1}.tabs button{position:relative}.tabs .dotn{position:absolute;top:4px;inset-inline-start:calc(50% + 8px);width:11px;height:11px;border-radius:50%;background:var(--bad);border:2px solid var(--bg)}
+.al{display:grid;place-items:center;min-height:48px;border-radius:12px;text-decoration:none;color:inherit}.cert{display:grid;gap:8px;border-bottom:1px solid var(--line);padding:10px 0}.cert:last-child{border:0}
 .lap .when{font-size:17px;font-weight:600}
 .empty{text-align:center;padding:26px 12px;display:grid;gap:8px;justify-items:center}.ava{width:112px;height:112px;border-radius:50%;background:var(--soft);display:grid;place-items:center;overflow:hidden;font:700 40px/1 "Barlow Semi Condensed",sans-serif}.ava img{width:100%;height:100%;object-fit:cover}.ava.s{width:44px;height:44px;font-size:18px;background:var(--field);color:#fff}.load{min-height:60vh;display:grid;place-content:center;text-align:center;gap:14px}
 .why{display:grid;gap:0}.why div{padding:16px 0;border-bottom:1px solid var(--line)}.why h3{font-size:22px;margin-bottom:4px}
@@ -163,8 +168,9 @@ cnlq|Cancel this call? You can book another time.|تلغي المكالمة؟ ت
 keep|Keep it|سيبها|Le garder|Mantenerla
 acn|Code|الكود|Code|Código
 aca|Activate|فعّل|Activer|Activar
+plan_|Plan|الخطة|Formule|Plan
 act_t|Active until|شغال لحد|Actif jusqu'au|Activa hasta
-acr|Add another code|ضيف كود تاني|Ajouter un autre code|Añadir otro código
+acr|I have a code|معايا كود|J'ai un code|Tengo un código
 e_act|That code does not work with this number, was used, or is older than 7 days.|الكود مش مطابق لرقمك، أو اتستخدم، أو عدى عليه 7 أيام.|Ce code ne marche pas avec ce numéro, a été utilisé ou a plus de 7 jours.|El código no sirve con este número, ya se usó o tiene más de 7 días.
 loading|Loading...|بيحمّل...|Chargement...|Cargando...
 offt|No connection|مفيش اتصال|Pas de connexion|Sin conexión
@@ -202,7 +208,7 @@ em3b|Your coach sets it up with you, then you can log what you spend.|الكوت
 askc|Want to change something? Tell your coach.|عايز تغيّر حاجة؟ قول للكوتش.|Envie de changer quelque chose ? Dis-le à ton coach.|¿Quieres cambiar algo? Díselo a tu coach.
 yourc|Your coach|الكوتش بتاعك|Ton coach|Tu coach
 nocall|No call booked.|مفيش مكالمة محجوزة.|Aucun appel réservé.|Ninguna llamada reservada.
-twoc|You have 2 calls a month.|ليك مكالمتين في الشهر.|Tu as 2 appels par mois.|Tienes 2 llamadas al mes.
+twoc|Calls in your plan each month: #.|المكالمات في خطتك كل شهر: #.|Appels inclus par mois : #.|Llamadas de tu plan al mes: #.
 nomsg|No messages yet. Say hi.|مفيش رسايل لسه. ابعت أول واحدة.|Pas encore de message. Dis bonjour.|Aún no hay mensajes. Saluda.
 night|Going to sleep|هنام|Je vais dormir|Me voy a dormir
 nightok|Good night. Checked in at|تصبح على خير. سجلت الساعة|Bonne nuit. Pointé à|Buenas noches. Registrado a las
@@ -213,6 +219,41 @@ cfd|Done. You can close this page.|تمام. تقدر تقفل الصفحة.|C'e
 cfx|This link does not work any more.|اللينك ده مبقاش شغال.|Ce lien ne fonctionne plus.|Este enlace ya no funciona.
 cfn|This call was cancelled.|المكالمة دي اتلغت.|Cet appel a été annulé.|Esta llamada se canceló.
 e_closed|UR Life Coach is not open yet.|UR Life Coach لسه ما فتحش.|UR Life Coach n'est pas encore ouvert.|UR Life Coach aún no está abierto.
+cpt|Choose your plan|اختار خطتك|Choisis ta formule|Elige tu plan
+cptb|The first 3 days are free. You pay after that, only if you want to continue.|أول 3 أيام مجاناً. بتدفع بعدهم، ولو حبيت تكمل بس.|Les 3 premiers jours sont gratuits. Tu paies ensuite, seulement si tu continues.|Los 3 primeros días son gratis. Pagas después, solo si quieres seguir.
+pmon|EGP a month|جنيه في الشهر|EGP par mois|EGP al mes
+pfirst|EGP for the first month, then # EGP a month|جنيه أول شهر، وبعدها # جنيه في الشهر|EGP le premier mois, puis # EGP par mois|EGP el primer mes, luego # EGP al mes
+f_calls|# coach calls a month, 45 minutes each|# مكالمات مع الكوتش في الشهر، كل واحدة 45 دقيقة|# appels avec ton coach par mois, 45 minutes chacun|# llamadas con tu coach al mes, de 45 minutos
+f_plan|A daily plan written by your coach|خطة يومية بيكتبها الكوتش|Un plan quotidien écrit par ton coach|Un plan diario escrito por tu coach
+f_chat|Direct chat with your coach|شات مباشر مع الكوتش|Discussion directe avec ton coach|Chat directo con tu coach
+f_photo|Photo check-ins your coach reviews|صور بيراجعها الكوتش|Photos vérifiées par ton coach|Fotos que revisa tu coach
+f_all|Everything in URC|كل اللي في URC|Tout ce qu'il y a dans URC|Todo lo de URC
+feet|Commitment fee, only if you want it|غرامة الالتزام، لو إنت عايزها بس|Pénalité d'engagement, seulement si tu veux|Cuota de compromiso, solo si quieres
+feeb|For a stronger push. If you miss more than 4 days in a month, each extra missed day costs 100 EGP, up to 499 EGP, and your next month is at double price. It never counts in the free days. If you turn it off later, it stops at the end of that month.|لو عايز حد يزقك أكتر. لو فوّت أكتر من 4 أيام في الشهر، كل يوم زيادة بـ100 جنيه لحد 499 جنيه، والشهر اللي بعده بالضعف. مش بتتحسب في الأيام المجانية. ولو قفلتها بعدين بتقف آخر الشهر.|Pour te motiver davantage. Au-delà de 4 jours manqués dans le mois, chaque jour coûte 100 EGP, jusqu'à 499 EGP, et le mois suivant est à prix double. Jamais pendant les jours gratuits. Si tu la désactives, elle s'arrête à la fin du mois.|Para un empujón extra. Si fallas más de 4 días en un mes, cada día extra cuesta 100 EGP, hasta 499 EGP, y el mes siguiente cuesta el doble. Nunca cuenta en los días gratis. Si la desactivas, termina al final del mes.
+startt|Get my 3 free days|عايز الـ3 أيام المجانية|Obtenir mes 3 jours gratuits|Quiero mis 3 días gratis
+wpp|To keep going, pay for your plan:|عشان تكمل، ادفع خطتك:|Pour continuer, règle ta formule :|Para seguir, paga tu plan:
+wct|Your 3 free days|الـ3 أيام المجانية|Tes 3 jours gratuits|Tus 3 días gratis
+wcp|You chose|إنت اخترت|Tu as choisi|Elegiste
+wcb|Our team will send you a code on WhatsApp. Enter it here and your app opens for 3 days. You pay nothing now.|فريقنا هيبعتلك كود على الواتساب. اكتبه هنا والتطبيق يفتح 3 أيام. مش هتدفع حاجة دلوقتي.|Notre équipe t'envoie un code sur WhatsApp. Saisis-le ici et ton appli s'ouvre pour 3 jours. Tu ne paies rien maintenant.|Nuestro equipo te enviará un código por WhatsApp. Escríbelo aquí y tu app se abre 3 días. Ahora no pagas nada.
+paidh|One last step|آخر خطوة|Dernière étape|Último paso
+paidt|Payment received|الدفع وصل|Paiement reçu|Pago recibido
+paidb|Enter the code we sent you on WhatsApp.|اكتب الكود اللي بعتناهولك على الواتساب.|Saisis le code envoyé sur WhatsApp.|Escribe el código que te enviamos por WhatsApp.
+chgp|Change plan|غيّر الخطة|Changer de formule|Cambiar de plan
+payt|Plan and payment|الخطة والدفع|Formule et paiement|Plan y pago
+haveco|Have a code?|معاك كود؟|Tu as un code ?|¿Tienes un código?
+frees|Free until|مجاني لحد|Gratuit jusqu'au|Gratis hasta
+freew|3 days, from the day your plan is ready|3 أيام، من يوم ما خطتك تجهز|3 jours, dès que ton plan est prêt|3 días, desde que tu plan esté listo
+feenow|Commitment fee this month|غرامة الالتزام الشهر ده|Pénalité ce mois-ci|Cuota de compromiso este mes
+feestop|Commitment fee stops after|غرامة الالتزام بتقف بعد|La pénalité s'arrête après le|La cuota termina después del
+cprof|About your coach|عن الكوتش بتاعك|À propos de ton coach|Sobre tu coach
+certs|Certificates|الشهادات|Certificats|Certificados
+nobio|Your coach has not added their details yet.|الكوتش لسه ما ضافش بياناته.|Ton coach n'a pas encore ajouté ses informations.|Tu coach aún no ha añadido sus datos.
+callp|Call|اتصل|Appeler|Llamar
+movez|Move and zoom|حرّك وكبّر|Déplace et zoome|Mueve y amplía
+usep|Use photo|استخدم الصورة|Utiliser|Usar foto
+zoom|Zoom|تكبير|Zoom|Zoom
+cnl2|Cancel|إلغاء|Annuler|Cancelar
+newm|New message|رسالة جديدة|Nouveau message|Mensaje nuevo
 e_net|Could not reach the server. Try again.|مش قادرين نوصل للسيرفر. جرب تاني.|Serveur injoignable. Réessaie.|No se pudo conectar. Inténtalo otra vez.
 e_wait|Too many tries. Wait a little, then try again.|محاولات كتير. استنى شوية وجرب تاني.|Trop d'essais. Attends un peu.|Demasiados intentos. Espera un poco.
 e_noacc|No account with this email. Sign up first.|مفيش حساب بالإيميل ده. اعمل حساب الأول.|Aucun compte avec cet e-mail. Inscris-toi.|No hay cuenta con este correo. Regístrate.
@@ -220,7 +261,7 @@ e_ptaken|This number already has an account.|الرقم ده عليه حساب �
 e_utaken|This username is taken.|اليوزر نيم ده مأخوذ.|Ce nom d'utilisateur est pris.|Este usuario ya existe.
 e_uname|Check the username.|راجع اليوزر نيم.|Vérifie le nom d'utilisateur.|Revisa el usuario.
 e_gone|That time was just taken. Pick another.|المعاد ده اتاخد حالاً. اختار غيره.|Ce créneau vient d'être pris. Choisis-en un autre.|Esa hora se acaba de ocupar. Elige otra.
-e_two|You already used your 2 calls this month.|استخدمت المكالمتين بتوع الشهر ده.|Tu as déjà utilisé tes 2 appels ce mois-ci.|Ya usaste tus 2 llamadas de este mes.
+e_two|You already used your calls for this month.|استخدمت مكالمات الشهر ده.|Tu as déjà utilisé tes appels ce mois-ci.|Ya usaste tus llamadas de este mes.
 language|Language|اللغة|Langue|Idioma
 h1|Get it off your chest|طلّع اللي جواك|Vide ton sac|Desahógate
 h1b|Exams, money, your health, a fight at home, a breakup, or no idea what's next. Tell a coach on a private call.|امتحانات، فلوس، صحتك، خناقة في البيت، انفصال، أو مش عارف رايح فين. احكي للكوتش في مكالمة خاصة.|Examens, argent, santé, dispute à la maison, rupture ou aucune idée de la suite. Parles-en à un coach en privé.|Exámenes, dinero, salud, una pelea en casa, una ruptura o no saber qué sigue. Cuéntaselo a un coach en privado.
@@ -326,7 +367,7 @@ of|of|من|sur|de
 ncall|Next call|المكالمة الجاية|Prochain appel|Próxima llamada
 bookn|Book the next call|احجز المكالمة الجاية|Réserver le prochain appel|Reservar la próxima llamada
 chat|Message your coach|كلم الكوتش|Écris à ton coach|Escribe a tu coach
-chatb|Your coach replies here. For anything urgent, use Urgent help below.|الكوتش بيرد هنا. لأي حاجة عاجلة استخدم «مساعدة عاجلة» تحت.|Ton coach répond ici. En cas d'urgence, utilise Aide urgente ci-dessous.|Tu coach responde aquí. Si es urgente, usa Ayuda urgente abajo.
+chatb|Only you and your coaching team can read this. For anything urgent, use Urgent help.|إنت وفريق الكوتشينج بس اللي بتشوفوا ده. لأي حاجة عاجلة استخدم «مساعدة عاجلة».|Seuls toi et ton équipe pouvez lire ceci. En cas d'urgence, utilise « Aide urgente ».|Solo tú y tu equipo pueden leer esto. Si es urgente, usa «Ayuda urgente».
 typ|Write a message|اكتب رسالة|Écris un message|Escribe un mensaje
 send|Send|ابعت|Envoyer|Enviar
 urg|Urgent help|مساعدة عاجلة|Aide urgente|Ayuda urgente
@@ -351,7 +392,7 @@ e_age|You need to be 18 or older to join.|لازم تكون 18 سنة أو أك�
 e_area|Write a few words, or tap one that sounds like you.|اكتب كلمتين، أو دوس على حاجة شبهك.|Écris quelques mots ou touche une proposition.|Escribe algo o toca una opción.
 e_slot|Pick a day and a time.|اختار يوم ووقت.|Choisis un jour et une heure.|Elige un día y una hora.
 </script>
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 <script src="native.js"></script>
 </body>
 </html>
