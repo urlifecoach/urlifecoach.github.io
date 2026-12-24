@@ -114,6 +114,8 @@ ul.gl{margin:0;padding-inline-start:20px;display:grid;gap:10px;font-size:17px}.a
 input[type=time],input[type=date]{-webkit-appearance:none;appearance:none;display:block;min-width:0;max-width:100%;text-align:start}input::-webkit-date-and-time-value{text-align:start;min-height:1.5em;margin:0}input[type=time]{height:48px}
 /* iPhone home-screen apps: 100% and svh come up short by the status bar (WebKit 301108), which lifted the tab bar. Keep this last: it has to win over html,body{height:100%}. */
 @media (display-mode:standalone){html,body{height:max(100vh,var(--full,0px))}}
+.nw{display:grid;gap:2px;min-height:56px;border-radius:12px;padding:8px 10px;background:var(--bg);width:100%;text-align:center}.nw b{font-size:17px;font-weight:600}.nw small{font-size:14px;font-weight:400}
+@media (display-mode:standalone){.tabs{padding-bottom:max(20px,calc(6px + env(safe-area-inset-bottom)))!important}}
 </style>
 <main id="app"><div class="open"><div class="logo"><h1>UR Life Coach</h1><p>Say what's wrong. We'll plan what's next.</p></div></div></main>
 <div id="over"></div>
@@ -459,6 +461,10 @@ spend|Add spending|ضيف مصروف|Ajouter une dépense|Añadir gasto
 amt|Amount (EGP)|المبلغ (جنيه)|Montant (EGP)|Importe (EGP)
 what|What for?|على إيه؟|Pour quoi ?|¿En qué?
 add|Add|ضيف|Ajouter|Añadir
+kq|Is it a need or a want?|أساسي ولا كمالي؟|Un besoin ou une envie ?|¿Necesidad o gusto?
+needsx|Has to be paid|لازم يتدفع|À payer absolument|Hay que pagarlo
+wantsx|Nice to have|عايزه بس مش لازم|Pour le plaisir|Un gusto
+e_nw|Choose Needs or Wants.|اختار أساسيات ولا كماليات.|Choisis Besoins ou Envies.|Elige Necesidades o Gustos.
 spent|Spent this month|مصاريف الشهر ده|Dépensé ce mois-ci|Gastado este mes
 of|of|من|sur|de
 ncall|Next call|المكالمة الجاية|Prochain appel|Próxima llamada
@@ -489,7 +495,7 @@ e_age|You need to be 13 or older to join.|لازم تكون 13 سنة أو أك�
 e_area|Write a few words, or tap one that sounds like you.|اكتب كلمتين، أو دوس على حاجة شبهك.|Écris quelques mots ou touche une proposition.|Escribe algo o toca una opción.
 e_slot|Pick a day and a time.|اختار يوم ووقت.|Choisis un jour et une heure.|Elige un día y una hora.
 </script>
-<script src="app.js?v=16"></script>
+<script src="app.js?v=17"></script>
 <script src="native.js"></script>
 </body>
 </html>
