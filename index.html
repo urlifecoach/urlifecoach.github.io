@@ -87,7 +87,11 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-l
 .chk{display:grid;grid-template-columns:26px minmax(0,1fr);gap:12px;align-items:start;font-weight:400;margin:0;cursor:pointer}.chk input{width:26px;height:26px;margin:0;accent-color:var(--pick)}
 .cc{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center;width:100%;text-align:start;padding:0}.cc .ava{width:64px;height:64px;font-size:26px}.cc span{color:var(--act);font-weight:600}
 .msg small{display:block;font-size:12px;opacity:.75;margin-top:2px}.chatbar{position:sticky;bottom:66px;background:var(--bg);padding:8px 0;z-index:1}.tabs button{position:relative}.tabs .dotn{position:absolute;top:4px;inset-inline-start:calc(50% + 8px);width:11px;height:11px;border-radius:50%;background:var(--bad);border:2px solid var(--bg)}
-.al{display:grid;place-items:center;min-height:48px;border-radius:12px;text-decoration:none;color:inherit}.cert{display:grid;gap:8px;border-bottom:1px solid var(--line);padding:10px 0}.cert:last-child{border:0}
+body{background:var(--strip,var(--bg))}.ol{text-align:center;font-weight:600;margin-bottom:8px}.open{gap:min(18px,2vh);padding:min(24px,2.6vh) 20px calc(14px + env(safe-area-inset-bottom));min-height:calc(100svh - env(safe-area-inset-top))}.open .logo .trk{width:min(220px,56vw,24vh)}.open h1{font-size:min(44px,5.4vh)}.open .logo p{margin-top:6px;font-size:17px}.open .two{gap:8px}.open .two button{min-height:46px}.open .acts{gap:8px;margin-bottom:0;margin-top:auto}.open .up,.open .in{min-height:50px}.open .pals button{color:#fff}.open .pals [aria-pressed=true]{border-color:#fff}.open .pals i{border:1.5px solid #fff9;height:30px}
+.page{flex:1;display:flex;flex-direction:column}.pbar{position:sticky;top:env(safe-area-inset-top);background:var(--bg);z-index:2;padding:6px 8px}.pbar button{display:flex;align-items:center;gap:4px;font-weight:600;color:var(--act);padding:8px 10px}.pbar svg{width:24px;height:24px}[dir=rtl] .pbar svg,[dir=rtl] .nav svg{transform:scaleX(-1)}.page .pad{padding-top:6px}.page section{display:grid;gap:4px}.page section p{font-size:17px}
+.nav{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:54px;padding:8px 0;border-radius:0;border-bottom:1px solid var(--line);font-weight:600;font-size:17px;text-align:start}.nav svg{width:22px;height:22px;color:var(--mut)}
+.page.in{animation:pin .28s ease-out}.back{animation:pbk .24s ease-out}[dir=rtl] .page.in{animation-name:pbk}[dir=rtl] .back{animation-name:pin}@keyframes pin{from{transform:translateX(60%);opacity:.3}}@keyframes pbk{from{transform:translateX(-40%);opacity:.3}}
+ul.gl{margin:0;padding-inline-start:20px;display:grid;gap:10px;font-size:17px}.al{display:grid;place-items:center;min-height:48px;border-radius:12px;text-decoration:none;color:inherit}.cert{display:grid;gap:8px;border-bottom:1px solid var(--line);padding:10px 0}.cert:last-child{border:0}
 .lap .when{font-size:17px;font-weight:600}
 .empty{text-align:center;padding:26px 12px;display:grid;gap:8px;justify-items:center}.ava{width:112px;height:112px;border-radius:50%;background:var(--soft);display:grid;place-items:center;overflow:hidden;font:700 40px/1 "Barlow Semi Condensed",sans-serif}.ava img{width:100%;height:100%;object-fit:cover}.ava.s{width:44px;height:44px;font-size:18px;background:var(--field);color:#fff}.load{min-height:60vh;display:grid;place-content:center;text-align:center;gap:14px}
 .why{display:grid;gap:0}.why div{padding:16px 0;border-bottom:1px solid var(--line)}.why h3{font-size:22px;margin-bottom:4px}
@@ -235,6 +239,39 @@ wpp|To keep going, pay for your plan:|عشان تكمل، ادفع خطتك:|Pou
 wct|Your 3 free days|الـ3 أيام المجانية|Tes 3 jours gratuits|Tus 3 días gratis
 wcp|You chose|إنت اخترت|Tu as choisi|Elegiste
 wcb|Our team will send you a code on WhatsApp. Enter it here and your app opens for 3 days. You pay nothing now.|فريقنا هيبعتلك كود على الواتساب. اكتبه هنا والتطبيق يفتح 3 أيام. مش هتدفع حاجة دلوقتي.|Notre équipe t'envoie un code sur WhatsApp. Saisis-le ici et ton appli s'ouvre pour 3 jours. Tu ne paies rien maintenant.|Nuestro equipo te enviará un código por WhatsApp. Escríbelo aquí y tu app se abre 3 días. Ahora no pagas nada.
+cht|Choose your theme|اختار شكل التطبيق|Choisis ton thème|Elige tu tema
+terms|Terms and Conditions|الشروط والأحكام|Conditions générales|Términos y condiciones
+privacy|Privacy|الخصوصية|Confidentialité|Privacidad
+inen|This page is in English and Arabic for now.|الصفحة دي بالعربي والإنجليزي دلوقتي.|Cette page est pour l'instant en anglais et en arabe.|Esta página está por ahora en inglés y árabe.
+upd|Last updated|آخر تحديث|Mise à jour :|Última actualización:
+agree|I agree to the Terms and Conditions, and I agree that my coaching team uses what I share as the Privacy page explains.|موافق على الشروط والأحكام، وموافق إن فريق الكوتشينج يستخدم اللي بكتبه زي ما صفحة الخصوصية بتوضح.|J'accepte les conditions générales et j'accepte que mon équipe utilise ce que je partage comme l'explique la page Confidentialité.|Acepto los términos y condiciones, y acepto que mi equipo use lo que comparto como explica la página de Privacidad.
+e_agree|Please agree to the terms to continue.|وافق على الشروط عشان تكمل.|Accepte les conditions pour continuer.|Acepta los términos para continuar.
+latew|Your call is less than 3 hours away. Changing it now uses one of your calls.|فاضل أقل من 3 ساعات على المكالمة. لو غيرتها دلوقتي هتتحسب من مكالماتك.|Ton appel est dans moins de 3 heures. Le changer utilise un de tes appels.|Faltan menos de 3 horas para tu llamada. Cambiarla ahora gasta una de tus llamadas.
+blk|This account is closed|الحساب ده اتقفل|Ce compte est fermé|Esta cuenta está cerrada
+blkb|It broke our Terms and Conditions. If you think this is a mistake, write to|الحساب خالف الشروط والأحكام. لو شايف إن في غلط، راسلنا على|Il n'a pas respecté nos conditions générales. Si tu penses que c'est une erreur, écris à|Incumplió nuestros términos y condiciones. Si crees que es un error, escribe a
+gt|You are under 18|سنك أقل من 18|Tu as moins de 18 ans|Tienes menos de 18 años
+gb|A parent or guardian has to approve first. We message them on WhatsApp.|لازم ولي أمرك يوافق الأول. هنكلمه على الواتساب.|Un parent ou tuteur doit d'abord accepter. On lui écrit sur WhatsApp.|Primero debe aprobarlo tu padre, madre o tutor. Le escribimos por WhatsApp.
+gname|Their full name|اسم ولي الأمر بالكامل|Son nom complet|Su nombre completo
+e_guard|Add your parent or guardian's name and their own phone number, not yours.|اكتب اسم ولي أمرك ورقمه هو، مش رقمك.|Ajoute le nom de ton parent ou tuteur et son propre numéro, pas le tien.|Añade el nombre de tu padre, madre o tutor y su propio número, no el tuyo.
+gwt|Waiting for your parent|في انتظار موافقة ولي أمرك|En attente de ton parent|Esperando a tu padre, madre o tutor
+gwb|Our team will message them on WhatsApp. When they approve, this screen changes by itself.|فريقنا هيكلمه على الواتساب. أول ما يوافق الشاشة دي هتتغير لوحدها.|Notre équipe lui écrit sur WhatsApp. Dès son accord, cet écran change tout seul.|Nuestro equipo le escribirá por WhatsApp. Cuando lo apruebe, esta pantalla cambiará sola.
+gwc|Wrong name or number? Delete the account and sign up again.|الاسم أو الرقم غلط؟ امسح الحساب واعمل حساب تاني.|Nom ou numéro erroné ? Supprime le compte et recommence.|¿Nombre o número equivocado? Elimina la cuenta y regístrate de nuevo.
+schq|Which school do you go to?|إنت في مدرسة إيه؟|Quelle est ton école ?|¿A qué colegio vas?
+gh|# wants to join UR Life Coach|# عايز يشترك في UR Life Coach|# veut rejoindre UR Life Coach|# quiere unirse a UR Life Coach
+gl1|A coach helps them plan their days: studies, sport, habits and money. It is not therapy or medical care.|كوتش بيساعده ينظم يومه: مذاكرة ورياضة وعادات وفلوس. ده مش علاج نفسي ولا طبي.|Un coach l'aide à organiser ses journées : études, sport, habitudes et argent. Ce n'est ni une thérapie ni un soin médical.|Un coach le ayuda a organizar sus días: estudios, deporte, hábitos y dinero. No es terapia ni atención médica.
+gl2|You join the first call. The coach does not start without you.|هتحضر أول مكالمة معاه. الكوتش مش بيبدأ من غيرك.|Tu participes au premier appel. Le coach ne commence pas sans toi.|Tú participas en la primera llamada. El coach no empieza sin ti.
+gl3|Messages stay inside the app, and supervisors can read them. The coach's private number is never shown.|الرسايل بتفضل جوه التطبيق والمشرفين يقدروا يقروها. رقم الكوتش الشخصي مش بيظهر.|Les messages restent dans l'appli et les superviseurs peuvent les lire. Le numéro privé du coach n'est jamais affiché.|Los mensajes quedan dentro de la app y los supervisores pueden leerlos. El número privado del coach nunca se muestra.
+gl4|You pay, not them. There are no missed-day fees under 18.|إنت اللي بتدفع مش هو. ومفيش غرامة أيام فايتة لأقل من 18 سنة.|C'est toi qui paies. Aucune pénalité avant 18 ans.|Pagas tú, no él o ella. Sin cuotas por días perdidos antes de los 18.
+gl5|You can write to us at any time to see or delete everything we keep.|تقدر تراسلنا في أي وقت تشوف كل اللي بنحتفظ بيه أو تمسحه.|Tu peux nous écrire à tout moment pour voir ou supprimer tout ce qu'on garde.|Puedes escribirnos cuando quieras para ver o borrar todo lo que guardamos.
+gsign|Your full name|اسمك بالكامل|Ton nom complet|Tu nombre completo
+gag|I am the parent or legal guardian. I agree to the Terms and to how the Privacy page says their information is used.|أنا ولي الأمر أو الوصي القانوني. موافق على الشروط وعلى استخدام بياناته زي ما صفحة الخصوصية بتوضح.|Je suis le parent ou tuteur légal. J'accepte les conditions et l'utilisation de ses informations décrite dans Confidentialité.|Soy el padre, la madre o el tutor legal. Acepto los términos y el uso de su información como explica la página de Privacidad.
+gyesb|I approve|أوافق|J'accepte|Apruebo
+gnob|I do not approve|لا أوافق|Je refuse|No lo apruebo
+gnoq|We delete the account and everything they entered.|هنمسح الحساب وكل اللي كتبه.|On supprime le compte et tout ce qu'il contient.|Eliminaremos la cuenta y todo lo que escribió.
+gyes|Approved|تمت الموافقة|Accepté|Aprobado
+gyb|Thank you. They can book the first call now. We send you its time so you can join.|شكراً. يقدر يحجز أول مكالمة دلوقتي. هنبعتلك المعاد عشان تحضرها.|Merci. Il ou elle peut réserver le premier appel. On t'enverra l'heure pour y participer.|Gracias. Ya puede reservar la primera llamada. Te enviaremos la hora para que participes.
+gno|The account was deleted. Thank you for telling us.|الحساب اتمسح. شكراً إنك بلغتنا.|Le compte a été supprimé. Merci de nous avoir prévenus.|La cuenta se eliminó. Gracias por avisarnos.
+e_gsign|Write your full name and tick the box.|اكتب اسمك بالكامل وعلّم على المربع.|Écris ton nom complet et coche la case.|Escribe tu nombre completo y marca la casilla.
 paidh|One last step|آخر خطوة|Dernière étape|Último paso
 paidt|Payment received|الدفع وصل|Paiement reçu|Pago recibido
 paidb|Enter the code we sent you on WhatsApp.|اكتب الكود اللي بعتناهولك على الواتساب.|Saisis le code envoyé sur WhatsApp.|Escribe el código que te enviamos por WhatsApp.
@@ -388,11 +425,11 @@ p_i|Isha|العشاء|Isha|Isha
 e_req|Please fill in every field.|املأ كل الخانات من فضلك.|Remplis tous les champs.|Rellena todos los campos.
 e_mail|Check your email address.|راجع الإيميل.|Vérifie ton e-mail.|Revisa tu correo.
 e_phone|That number is not valid for this country.|الرقم مش صحيح للدولة دي.|Numéro invalide pour ce pays.|Ese número no es válido en este país.
-e_age|You need to be 18 or older to join.|لازم تكون 18 سنة أو أكبر عشان تشترك.|Tu dois avoir au moins 18 ans.|Debes tener al menos 18 años.
+e_age|You need to be 13 or older to join.|لازم تكون 13 سنة أو أكبر عشان تشترك.|Tu dois avoir au moins 13 ans.|Debes tener al menos 13 años.
 e_area|Write a few words, or tap one that sounds like you.|اكتب كلمتين، أو دوس على حاجة شبهك.|Écris quelques mots ou touche une proposition.|Escribe algo o toca una opción.
 e_slot|Pick a day and a time.|اختار يوم ووقت.|Choisis un jour et une heure.|Elige un día y una hora.
 </script>
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 <script src="native.js"></script>
 </body>
 </html>
