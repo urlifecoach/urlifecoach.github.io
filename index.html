@@ -96,6 +96,20 @@ ul.gl{margin:0;padding-inline-start:20px;display:grid;gap:10px;font-size:17px}.a
 .empty{text-align:center;padding:26px 12px;display:grid;gap:8px;justify-items:center}.ava{width:112px;height:112px;border-radius:50%;background:var(--soft);display:grid;place-items:center;overflow:hidden;font:700 40px/1 "Barlow Semi Condensed",sans-serif}.ava img{width:100%;height:100%;object-fit:cover}.ava.s{width:44px;height:44px;font-size:18px;background:var(--field);color:#fff}.load{min-height:60vh;display:grid;place-content:center;text-align:center;gap:14px}
 .why{display:grid;gap:0}.why div{padding:16px 0;border-bottom:1px solid var(--line)}.why h3{font-size:22px;margin-bottom:4px}
 .toast{color-scheme:light;position:fixed;bottom:86px;left:50%;transform:translateX(-50%);background:#16181d;color:#fff;border:1px solid #454c58;padding:8px 8px 8px 16px;border-radius:12px;z-index:6;display:flex;gap:8px;align-items:center;width:max-content;max-width:92vw}.toast button{color:var(--sun);font-weight:600}
+.how2{margin:0;padding:0;list-style:none;display:grid;gap:4px;counter-reset:s}.how2 li{counter-increment:s;display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:center;padding:8px 10px;border-radius:12px;font-size:17px}.how2 li::before{content:counter(s);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:700;background:var(--soft)}.how2 li.on{background:var(--soft);font-weight:600}.how2 li.on::before{background:var(--pick);color:#fff}
+.film{color-scheme:light;justify-self:center;width:214px;height:380px;border-radius:34px;background:#16181d;padding:7px;font:600 11px/1.2 Barlow,Cairo,sans-serif;color:#16181d}.film .scr{position:relative;height:100%;border-radius:27px;overflow:hidden;background:#fff}.film img{display:block;width:34px;height:34px;border-radius:8px}.film em{font-style:normal}.film b{font-weight:600}
+.film .scr>div{position:absolute;transition:transform .45s ease,opacity .35s}.film .web{inset:0;background:#2347c5;color:#fff}.film .fl{display:grid;justify-items:center;gap:8px;padding-top:96px}.film .fl img{width:64px;height:64px;border-radius:15px}.film .fl b{font-size:18px}.film .fl i{width:130px;height:22px;border-radius:7px;background:#fff3}
+.film .sbar{position:absolute;inset:auto 8px 12px;display:grid;grid-template-columns:30px 1fr 34px;gap:5px;color:#16181d;align-items:center;text-align:center;font-size:10px}.film .sbar>*{background:#fff;border-radius:16px;height:32px;display:grid;place-items:center;overflow:hidden}.film .abar{position:absolute;inset:0 0 auto;height:52px;padding:18px 8px 6px 12px;background:#eceef2;color:#16181d;display:flex;justify-content:space-between;align-items:center;font-size:10px}.film .abar .v{writing-mode:vertical-rl;letter-spacing:0}
+.film .menu{background:#fff;border-radius:16px;padding:6px;width:142px;box-shadow:0 6px 24px #0005;opacity:0;transform:scale(.6)}.film.ios .menu{right:8px;bottom:50px;transform-origin:100% 100%}.film.and .menu{right:6px;top:44px;transform-origin:100% 0}.film p{display:flex;align-items:center;gap:7px;height:32px;padding:0 9px;border-radius:9px}.film p:empty::before{content:"";height:8px;width:70%;border-radius:4px;background:#e2e5ea}.film svg{width:17px;height:17px;flex:none}
+.film .hot{transition:background .3s .7s}.film .rw{display:flex;gap:9px;align-items:center;padding:8px}
+.film .sheet2{inset:120px 0 0;background:#f2f3f6;border-radius:18px 18px 0 0;padding:10px;transform:translateY(105%);overflow:hidden}.film .roll{background:#fff;border-radius:12px;padding:4px;transition:transform .7s .5s}.film .sheet2 .rw{position:relative;z-index:1;background:#f2f3f6;margin:-10px -10px 0;padding:14px 16px 8px}.film .sheet2 p{justify-content:space-between}
+.film .dlg{inset:70px 0 0;background:#f2f3f6;border-radius:18px 18px 0 0;padding:10px;transform:translateY(105%)}.film .dlg .rw{background:#fff;border-radius:12px;margin-top:10px}.film .hd{display:flex;justify-content:space-between;align-items:center}.film .hd span{width:28px;height:28px;border-radius:50%;background:#fff;display:grid;place-items:center}.film .hd b,.film .ok b{background:#2347c5;color:#fff;border-radius:15px;padding:8px 14px}.film .sw{justify-content:space-between}.film .sw i{flex:none;width:32px;height:19px;border-radius:10px;background:radial-gradient(circle at 23px 50%,#fff 7px,#34a853 7.5px)}.film .mid{inset:130px 14px auto;border-radius:18px;transform:translateY(260px);opacity:0;background:#fff}.film .ok{display:flex;justify-content:flex-end;margin-top:12px}
+.film .desk2{inset:0;background:#c9d6f5;padding:44px 16px;display:grid;grid-template-columns:repeat(4,34px);justify-content:space-between;gap:18px 0;align-content:start;opacity:0;justify-items:center}.film .desk2 s{width:34px;height:34px;border-radius:8px;background:#fff9}.film .ap{display:grid;justify-items:center;gap:3px;font-size:8px;text-align:center;width:46px;margin:0 -6px;transform:scale(0);transition:transform .5s .5s}
+.film .run{inset:0;background:#2347c5;color:#fff;display:grid;place-content:center;justify-items:center;gap:10px;font-size:20px;opacity:0;transform:scale(.3)}.film .run img{width:76px;height:76px;border-radius:18px}
+.film .fg{position:absolute;width:34px;height:34px;border-radius:50%;background:#16181d59;border:2px solid #fff;left:0;top:0;transition:transform .8s ease;animation:tp 2.4s infinite}@keyframes tp{0%,45%{scale:1}58%{scale:.65}72%,100%{scale:1}}
+.film[data-s="1"] .menu{opacity:1;transform:none}.film[data-s="2"] .sheet2{transform:none}.film[data-s="2"] .roll{transform:translateY(-26px)}.film[data-s="3"] .dlg:not(.mid),.film.and[data-s="2"] .mid{transform:none;opacity:1}.film[data-s="4"] .desk2,.film[data-s="5"] .desk2{opacity:1}.film[data-s="4"] .ap,.film[data-s="5"] .ap{transform:none}.film[data-s="5"] .run{opacity:1;transform:none}
+.film[data-s="1"] .menu .hot,.film[data-s="2"] .roll .hot{background:#cfe0ff}
+.ios .fg{transform:translate(159px,321px)}.ios[data-s="1"] .fg{transform:translate(120px,212px)}.ios[data-s="2"] .fg{transform:translate(120px,256px)}.ios[data-s="3"] .fg{transform:translate(148px,79px)}.ios[data-s="4"] .fg,.ios[data-s="5"] .fg,.and[data-s="4"] .fg,.and[data-s="5"] .fg{transform:translate(154px,96px)}.and .fg{transform:translate(170px,18px)}.and[data-s="1"] .fg{transform:translate(110px,116px)}.and[data-s="2"] .fg{transform:translate(132px,196px)}.film[data-s="5"] .fg{opacity:0}
 </style>
 <main id="app"><div class="open"><div class="logo"><h1>UR Life Coach</h1><p>Say what's wrong. We'll plan what's next.</p></div></div></main>
 <div id="over"></div>
@@ -278,6 +292,50 @@ accb|Accept and continue|أوافق وأكمل|Accepter et continuer|Aceptar y c
 ntc|If you do not agree, you can delete your account here.|لو مش موافق، تقدر تمسح حسابك من هنا.|Si tu n'es pas d'accord, tu peux supprimer ton compte ici.|Si no estás de acuerdo, puedes eliminar tu cuenta aquí.
 cl1|We're working on updates|بنشتغل على تحديثات|Mise à jour en cours|Estamos con mejoras
 cl2|UR Life Coach will be back soon.|UR Life Coach راجع قريب.|UR Life Coach revient bientôt.|UR Life Coach volverá pronto.
+idn|We check it with your ID before the first call.|بنتأكد منه بالبطاقة قبل أول مكالمة.|On le vérifie avec ta pièce d'identité avant le premier appel.|Lo comprobamos con tu documento antes de la primera llamada.
+idt|Show us you are 18 or older|أكّد إن سنك 18 أو أكبر|Confirme que tu as 18 ans ou plus|Confirma que tienes 18 años o más
+idb|Take a photo of your national ID, passport or driving licence.|صوّر بطاقتك أو الباسبور أو رخصة القيادة.|Prends en photo ta carte d'identité, ton passeport ou ton permis.|Haz una foto de tu documento, pasaporte o carné de conducir.
+idr|We could not read the last photo. Please take a clearer one.|مقدرناش نقرا الصورة اللي فاتت. صوّر واحدة أوضح.|La dernière photo était illisible. Reprends-en une plus nette.|No pudimos leer la última foto. Haz una más clara.
+id1|Your photo, name and date of birth must be clear.|صورتك واسمك وتاريخ ميلادك لازم يبانوا كويس.|Ta photo, ton nom et ta date de naissance doivent être lisibles.|Tu foto, nombre y fecha de nacimiento deben verse bien.
+id2|If your date of birth is printed separately, cover the ID number and address with your finger.|لو تاريخ ميلادك مكتوب لوحده، غطّي الرقم القومي والعنوان بصباعك.|Si ta date de naissance est imprimée à part, cache le numéro et l'adresse avec ton doigt.|Si tu fecha de nacimiento aparece aparte, tapa el número y la dirección con el dedo.
+id3|Good light, no glare.|إضاءة كويسة ومن غير لمعة.|Bonne lumière, sans reflet.|Buena luz, sin reflejos.
+idc|Open the camera|افتح الكاميرا|Ouvrir l'appareil photo|Abrir la cámara
+idq|Can you read the name and date clearly?|الاسم والتاريخ واضحين؟|Le nom et la date sont-ils lisibles ?|¿Se leen bien el nombre y la fecha?
+idgo|Yes, send it|أيوه، ابعتها|Oui, l'envoyer|Sí, enviarla
+idre|Take it again|صوّر تاني|Reprendre la photo|Repetir la foto
+idp|Only the admin or a supervisor opens this photo. It is deleted as soon as they check your age, and your ID number is never saved.|الأدمن أو المشرف بس اللي بيفتح الصورة. بتتمسح أول ما يتأكد من سنك، ورقم البطاقة عمره ما بيتسجل.|Seul l'administrateur ou un superviseur ouvre cette photo. Elle est supprimée dès que ton âge est vérifié, et ton numéro n'est jamais enregistré.|Solo el administrador o un supervisor abre esta foto. Se borra en cuanto comprueba tu edad y tu número nunca se guarda.
+idu|Under 18? Delete this account and sign up again with your real birth date. A parent will approve, and no ID is needed.|أقل من 18؟ امسح الحساب وسجل تاني بتاريخ ميلادك الحقيقي. ولي أمرك هيوافق، ومش هتحتاج بطاقة.|Moins de 18 ans ? Supprime ce compte et réinscris-toi avec ta vraie date de naissance. Un parent donnera son accord, sans pièce d'identité.|¿Menor de 18? Borra esta cuenta y regístrate con tu fecha real. Tu padre, madre o tutor lo aprobará, sin documento.
+idw|Checking your age|بنتأكد من سنك|Vérification de ton âge|Comprobando tu edad
+idwb|Someone from our team is looking at it. When it is done, this screen changes by itself and you can book your call.|حد من فريقنا بيراجعها. أول ما يخلص الشاشة هتتغير لوحدها وتقدر تحجز مكالمتك.|Quelqu'un de l'équipe s'en occupe. Ensuite, cet écran change tout seul et tu peux réserver ton appel.|Alguien del equipo la está revisando. Después, esta pantalla cambiará sola y podrás reservar tu llamada.
+gat|A parent has to approve first|لازم ولي أمرك يوافق الأول|Un parent doit d'abord accepter|Primero debe aprobarlo tu padre, madre o tutor
+gab|Your ID shows you are under 18. Add your parent or guardian and we will message them on WhatsApp.|بطاقتك بتقول إن سنك أقل من 18. اكتب اسم ولي أمرك ورقمه وهنكلمه على الواتساب.|Ta pièce d'identité indique moins de 18 ans. Ajoute ton parent ou tuteur, on lui écrira sur WhatsApp.|Tu documento indica que tienes menos de 18 años. Añade a tu padre, madre o tutor y le escribiremos por WhatsApp.
+ins|Add the app to your home screen|ضيف التطبيق على الشاشة الرئيسية|Ajoute l'app à ton écran d'accueil|Añade la app a tu pantalla de inicio
+insb|UR Life Coach opens from your home screen, like any other app.|UR Life Coach بيفتح من الشاشة الرئيسية زي أي تطبيق.|UR Life Coach s'ouvre depuis l'écran d'accueil, comme toute autre app.|UR Life Coach se abre desde la pantalla de inicio, como cualquier app.
+i_share|Share|مشاركة|Partager|Compartir
+i_add|Add to Home Screen|إضافة إلى الشاشة الرئيسية|Sur l'écran d'accueil|Añadir a pantalla de inicio
+i_ok|Add|إضافة|Ajouter|Añadir
+i_web|Open as Web App|فتح كتطبيق ويب|Ouvrir comme app web|Abrir como app web
+i_inst|Install|تثبيت|Installer|Instalar
+i_s1|Tap ••• at the bottom of Safari, then Share.|دوس ••• تحت في Safari، وبعدين مشاركة.|Touche ••• en bas de Safari, puis Partager.|Toca ••• abajo en Safari y luego Compartir.
+i_s2|Scroll down and tap Add to Home Screen.|انزل لتحت ودوس إضافة إلى الشاشة الرئيسية.|Descends et touche Sur l'écran d'accueil.|Baja y toca Añadir a pantalla de inicio.
+i_s3|Keep Open as Web App on, then tap Add.|سيب «فتح كتطبيق ويب» شغّال ودوس إضافة.|Laisse Ouvrir comme app web activé, puis touche Ajouter.|Deja activado Abrir como app web y toca Añadir.
+i_s4|Open UR Life Coach from your home screen.|افتح UR Life Coach من الشاشة الرئيسية.|Ouvre UR Life Coach depuis l'écran d'accueil.|Abre UR Life Coach desde la pantalla de inicio.
+i_a1|Tap the three dots at the top of Chrome.|دوس التلات نقط فوق في Chrome.|Touche les trois points en haut de Chrome.|Toca los tres puntos arriba en Chrome.
+i_a2|Tap Add to Home Screen.|دوس إضافة إلى الشاشة الرئيسية.|Touche Sur l'écran d'accueil.|Toca Añadir a pantalla de inicio.
+i_a3|Tap Install.|دوس تثبيت.|Touche Installer.|Toca Instalar.
+i_old|No ••• button? Tap the Share icon instead.|مفيش زرار •••؟ دوس علامة المشاركة على طول.|Pas de bouton ••• ? Touche directement l'icône Partager.|¿No ves •••? Toca directamente el icono Compartir.
+i_in|The first time you open it there, sign in once with a code sent to|أول مرة تفتحه من هناك، ادخل مرة واحدة بكود هيوصل على|À la première ouverture, connecte-toi une fois avec un code envoyé à|La primera vez que la abras, entra una vez con un código enviado a
+in1|Open this in Safari|افتح الصفحة دي في Safari|Ouvre cette page dans Safari|Abre esta página en Safari
+in1a|Open this in Chrome|افتح الصفحة دي في Chrome|Ouvre cette page dans Chrome|Abre esta página en Chrome
+in2|The app cannot be installed from here. Copy the link and paste it there.|مينفعش تنزّل التطبيق من هنا. انسخ اللينك والصقه هناك.|L'app ne peut pas s'installer d'ici. Copie le lien et colle-le là-bas.|La app no se puede instalar desde aquí. Copia el enlace y pégalo allí.
+copyl|Copy the link|انسخ اللينك|Copier le lien|Copiar el enlace
+copied|Copied|اتنسخ|Copié|Copiado
+dk1|Open this on your phone|افتحه على موبايلك|Ouvre-le sur ton téléphone|Ábrelo en tu teléfono
+dk2|UR Life Coach works from your phone's home screen. Open this link there and sign in with the same email.|UR Life Coach بيشتغل من الشاشة الرئيسية للموبايل. افتح اللينك ده هناك وادخل بنفس الإيميل.|UR Life Coach fonctionne depuis l'écran d'accueil du téléphone. Ouvre ce lien et connecte-toi avec le même e-mail.|UR Life Coach funciona desde la pantalla de inicio del teléfono. Abre este enlace allí y entra con el mismo correo.
+nt1|Get a reminder for every task|تنبيه لكل مهمة في ميعادها|Un rappel pour chaque tâche|Un aviso para cada tarea
+nt2|Your phone tells you when a task starts, even when the app is closed.|موبايلك هينبهك لما ميعاد المهمة ييجي، حتى والتطبيق مقفول.|Ton téléphone te prévient à l'heure de chaque tâche, même app fermée.|Tu teléfono te avisa a la hora de cada tarea, aunque la app esté cerrada.
+nt3|Turn on reminders|شغّل التنبيهات|Activer les rappels|Activar avisos
+nt4|Reminders are off. Turn them on in your phone's Settings, Notifications, UR Life Coach.|التنبيهات مقفولة. شغّلها من إعدادات الموبايل، الإشعارات، UR Life Coach.|Rappels désactivés. Active-les dans Réglages, Notifications, UR Life Coach.|Avisos desactivados. Actívalos en Ajustes, Notificaciones, UR Life Coach.
 paidh|One last step|آخر خطوة|Dernière étape|Último paso
 paidt|Payment received|الدفع وصل|Paiement reçu|Pago recibido
 paidb|Enter the code we sent you on WhatsApp.|اكتب الكود اللي بعتناهولك على الواتساب.|Saisis le code envoyé sur WhatsApp.|Escribe el código que te enviamos por WhatsApp.
@@ -376,7 +434,7 @@ alld|Full lap. Day complete.|لفة كاملة. اليوم خلص.|Tour complet.
 nextt|Next|اللي جاي|Suivant|Siguiente
 needp|Photo needed|محتاجة صورة|Photo requise|Requiere foto
 nophoto|No photo, just tick it|من غير صورة، علّم بس|Sans photo, coche simplement|Sin foto, solo márcala
-photo|Take or choose a photo|صوّر أو اختار صورة|Prendre ou choisir une photo|Hacer o elegir una foto
+photo|Take the photo now|صوّر دلوقتي|Prendre la photo|Hacer la foto ahora
 skipp|Mark done without a photo|علّم إنها خلصت من غير صورة|Marquer fait sans photo|Marcar sin foto
 hint_study|Your open book or screen.|الكتاب أو الشاشة قدامك.|Ton livre ouvert ou ton écran.|Tu libro abierto o tu pantalla.
 hint_pray|Just your prayer mat. No people in the picture.|سجادة الصلاة بس. من غير أشخاص في الصورة.|Seulement ton tapis de prière. Personne sur la photo.|Solo tu alfombra de oración. Sin personas.
@@ -435,7 +493,7 @@ e_age|You need to be 13 or older to join.|لازم تكون 13 سنة أو أك�
 e_area|Write a few words, or tap one that sounds like you.|اكتب كلمتين، أو دوس على حاجة شبهك.|Écris quelques mots ou touche une proposition.|Escribe algo o toca una opción.
 e_slot|Pick a day and a time.|اختار يوم ووقت.|Choisis un jour et une heure.|Elige un día y una hora.
 </script>
-<script src="app.js?v=8"></script>
+<script src="app.js?v=9"></script>
 <script src="native.js"></script>
 </body>
 </html>
