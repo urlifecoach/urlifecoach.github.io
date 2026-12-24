@@ -112,6 +112,8 @@ ul.gl{margin:0;padding-inline-start:20px;display:grid;gap:10px;font-size:17px}.a
 .film[data-s="1"] .menu{opacity:1;transform:none}.film[data-s="2"] .sheet2{transform:none}.film[data-s="2"] .roll{transform:translateY(-26px)}.film[data-s="3"] .dlg:not(.mid),.film.and[data-s="2"] .mid{transform:none;opacity:1}.film[data-s="4"] .desk2,.film[data-s="5"] .desk2{opacity:1}.film[data-s="4"] .ap,.film[data-s="5"] .ap{transform:none}.film[data-s="5"] .run{opacity:1;transform:none}
 .film[data-s="1"] .menu .hot,.film[data-s="2"] .roll .hot{background:#cfe0ff}
 .ios .fg{transform:translate(159px,321px)}.ios[data-s="1"] .fg{transform:translate(120px,212px)}.ios[data-s="2"] .fg{transform:translate(120px,256px)}.ios[data-s="3"] .fg{transform:translate(148px,79px)}.ios[data-s="4"] .fg,.ios[data-s="5"] .fg,.and[data-s="4"] .fg,.and[data-s="5"] .fg{transform:translate(154px,96px)}.and .fg{transform:translate(170px,18px)}.and[data-s="1"] .fg{transform:translate(110px,116px)}.and[data-s="2"] .fg{transform:translate(132px,196px)}.film[data-s="5"] .fg{opacity:0}
+/* iPhone gives time and date boxes their own width and height; make them follow the layout */
+input[type=time],input[type=date]{-webkit-appearance:none;appearance:none;display:block;min-width:0;max-width:100%;text-align:start}input::-webkit-date-and-time-value{text-align:start;min-height:1.5em;margin:0}input[type=time]{height:48px}
 </style>
 <main id="app"><div class="open"><div class="logo"><h1>UR Life Coach</h1><p>Say what's wrong. We'll plan what's next.</p></div></div></main>
 <div id="over"></div>
@@ -500,7 +502,7 @@ e_age|You need to be 13 or older to join.|لازم تكون 13 سنة أو أك�
 e_area|Write a few words, or tap one that sounds like you.|اكتب كلمتين، أو دوس على حاجة شبهك.|Écris quelques mots ou touche une proposition.|Escribe algo o toca una opción.
 e_slot|Pick a day and a time.|اختار يوم ووقت.|Choisis un jour et une heure.|Elige un día y una hora.
 </script>
-<script src="app.js?v=12"></script>
+<script src="app.js?v=13"></script>
 <script src="native.js"></script>
 </body>
 </html>
