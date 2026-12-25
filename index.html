@@ -93,7 +93,7 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-l
 .cc{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center;width:100%;text-align:start;padding:0}.cc .ava{width:64px;height:64px;font-size:26px}.cc span{color:var(--act);font-weight:600}
 .msg small{display:block;font-size:12px;opacity:.75;margin-top:2px}.chatbar{position:sticky;bottom:var(--tabs,66px);background:var(--page);padding:8px 0;margin-inline:-4px;z-index:1}.chatbar .err:empty{display:none}.chatbar input#msg{border-radius:24px;border-color:transparent;background:var(--card);flex:1;padding-inline:18px}.snd{flex:none;width:48px;height:48px;border-radius:50%;padding:0;background:var(--pick);color:#fff;display:grid;place-items:center}.snd svg{width:22px;height:22px}[dir=rtl] .snd svg{transform:scaleX(-1)}
 .chat{display:flex;flex-direction:column;gap:12px;padding:14px 16px 0}.chat .note{text-align:center;font-size:13px;padding-inline:14px}.chat .msgs{gap:0}.chat .msg{background:var(--card);margin-top:12px;border-radius:20px;border-end-start-radius:6px;padding:9px 14px 7px;scroll-margin-bottom:calc(var(--tabs,66px) + 84px)}.chat .msg.me{background:var(--pick);border-end-start-radius:20px;border-end-end-radius:6px}.chat .msg.same{margin-top:3px}.chat .msg.more1{border-radius:20px}.chat .msg.more1 small{display:none}.chat .msg>span{display:block}.chat .msg small{text-align:end;font-size:11.5px;margin-top:1px}
-.chat .empty{margin:auto}.chat .empty .gi{background:var(--card);width:52px;height:52px;border-radius:50%}.dsep{text-align:center;margin:18px 0 2px}.msgs .dsep:first-child{margin-top:2px}.dsep span{font-size:13px;font-weight:600;color:var(--mut)}
+.chat .empty{margin:auto}.chat .empty .gi{background:var(--card);width:52px;height:52px;border-radius:50%}.page .chat{padding:14px 16px 0;gap:12px}.page .chatbar{bottom:0;padding-bottom:calc(8px + env(safe-area-inset-bottom))}.bk{flex:none;width:36px;height:44px;margin-inline:-8px -4px;display:grid;place-items:center;color:#fff;padding:0}.bk svg{width:26px;height:26px}[dir=rtl] .bk svg{transform:scaleX(-1)}.ibh h1{font-size:28px;flex:1}.ibh h1:lang(ar){font-size:23px}.ib{gap:24px;align-content:start}.ib .note{text-align:center;font-size:13px;padding-inline:14px}.card .thr{min-height:76px;gap:12px}.card .thr+*::before{inset-inline-start:70px}.thr .ava{flex:none}.thr .tx{flex:1;min-width:0;display:grid;gap:2px}.thr .tx small{font-size:14px;font-weight:400;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.thr .tx .nw1{color:var(--ink);font-weight:600}.thr .en{display:grid;justify-items:end;gap:4px;align-self:start;padding-top:5px}.thr .en small{font-size:12px;font-weight:400;color:var(--mut)}.cnt{min-width:22px;height:22px;border-radius:11px;padding:0 6px;background:var(--bad);color:#fff;font:600 13px/22px Barlow,sans-serif;text-align:center}.ib .callb{color:#fff}.thr .ava svg,.chw .ava svg{color:inherit}.ava.s.sup2{background:var(--pick)}.chh .ava.s.sup2{background:var(--field)}.ava.s.fin2{background:var(--sun);color:#16181d}.dsep{text-align:center;margin:18px 0 2px}.msgs .dsep:first-child{margin-top:2px}.dsep span{font-size:13px;font-weight:600;color:var(--mut)}
 .chh{position:sticky;top:env(safe-area-inset-top);z-index:2;display:grid;gap:12px;padding:12px 14px 14px}.chw{display:flex;gap:10px;align-items:center;text-align:start;padding:0;flex:1}.chw>span:last-child{display:grid}.chw b{font:700 20px/1.15 "Barlow Semi Condensed",Cairo,sans-serif;overflow-wrap:anywhere}.chw small,.callb small{font-size:13px}.chw .ava svg{width:22px;height:22px}.urgb{flex:none;min-height:44px;border-radius:22px;padding:6px 14px;font-weight:600;font-size:15px;background:#fff;color:#a3231b}
 .callb{display:flex;align-items:center;gap:10px;background:var(--field);border-radius:16px;padding:8px 8px 8px 14px}[dir=rtl] .callb{padding:8px 14px 8px 8px}.callb>svg{flex:none;width:22px;height:22px;color:var(--sun)}.callb>div{flex:1;display:grid;line-height:1.3}.callb b{font-weight:600}.callb button,.callb a{flex:none;min-height:44px;border-radius:12px;padding:8px 14px;font-weight:600;background:var(--sun);color:#16181d;text-decoration:none;display:grid;place-items:center}.callb a+button{background:none;color:#fff;padding-inline:8px}.callb .ok{color:var(--sun)}.tabs button{position:relative}.tabs .dotn{position:absolute;top:4px;inset-inline-start:calc(50% + 8px);width:11px;height:11px;border-radius:50%;background:var(--bad);border:2px solid var(--bg)}
 body{background:var(--strip,var(--bg))}.ol{text-align:center;font-weight:600;margin-bottom:8px}.open{gap:min(18px,2vh);padding:min(24px,2.6vh) 20px calc(14px + env(safe-area-inset-bottom));min-height:calc(100svh - env(safe-area-inset-top))}@media (display-mode:standalone){.open{min-height:calc(max(100vh,var(--full,0px)) - env(safe-area-inset-top))}}.open .logo .trk{width:min(220px,56vw,24vh)}.open h1{font-size:min(44px,5.4vh)}.open .logo p{margin-top:6px;font-size:17px}.open .two{gap:8px}.open .two button{min-height:46px}.open .acts{gap:8px;margin-bottom:0;margin-top:auto}.open .up,.open .in{min-height:50px}.open .pals button{color:#fff}.open .pals [aria-pressed=true]{border-color:#fff}.open .pals i{border:1.5px solid #fff9;height:30px}
@@ -532,7 +532,21 @@ e_nw|Choose Needs or Wants.|اختار أساسيات ولا كماليات.|Cho
 spent|Spent this month|مصاريف الشهر ده|Dépensé ce mois-ci|Gastado este mes
 of|of|من|sur|de
 cteam|Your coaching team|فريق الكوتشينج بتاعك|Ton équipe de coaching|Tu equipo de coaching
-bookb|Book|احجز|Réserver|Reservar
+bookc|Book|احجز|Réserver|Reservar
+inbox|Messages and calls|رسايل ومكالمات|Messages et appels|Mensajes y llamadas
+ibm|Messages|الرسايل|Messages|Mensajes
+ibc|Calls|المكالمات|Appels|Llamadas
+ibn|Each team sees only its own chat.|كل فريق بيشوف الشات بتاعه بس.|Chaque équipe ne voit que son propre chat.|Cada equipo solo ve su propio chat.
+supt|Customer support|خدمة العملاء|Service client|Atención al cliente
+supsub|The app, your account, call times|التطبيق وحسابك ومواعيد المكالمات|L'app, ton compte, les horaires d'appel|La app, tu cuenta, horarios de llamada
+supb|Ask about the app, your account or your call times. Never send a password or a code here.|اسأل عن التطبيق أو حسابك أو مواعيد المكالمات. متبعتش هنا كلمة سر أو كود أبداً.|Pose tes questions sur l'app, ton compte ou tes appels. N'envoie jamais ici un mot de passe ou un code.|Pregunta sobre la app, tu cuenta o tus llamadas. Nunca envíes aquí una contraseña o un código.
+fint|Finance team|الحسابات|Équipe finance|Equipo de finanzas
+finsub|Payments, codes and your plan|الدفع والأكواد والباقة|Paiements, codes et abonnement|Pagos, códigos y tu plan
+coasub|Your day, your plan, how you feel|يومك وخطتك وحاسس بإيه|Ta journée, ton plan, ton humeur|Tu día, tu plan, cómo te sientes
+finb|Ask about payments, codes or your subscription. Never send a card number, PIN or password here.|اسأل عن الدفع أو الأكواد أو الاشتراك. متبعتش هنا رقم كارت أو رقم سري أبداً.|Pose tes questions sur les paiements, les codes ou l'abonnement. N'envoie jamais ici un numéro de carte, un code PIN ou un mot de passe.|Pregunta sobre pagos, códigos o tu suscripción. Nunca envíes aquí un número de tarjeta, PIN o contraseña.
+youm|You:|إنت:|Toi :|Tú:
+askcall|Ask us to call your phone|اطلب نكلمك تليفون|Demande-nous de t'appeler|Pide que te llamemos
+askd|Please call me on my phone. It is about: |ممكن تكلموني على التليفون؟ الموضوع: |Pouvez-vous m'appeler ? C'est à propos de : |¿Pueden llamarme por teléfono? Es sobre: 
 change|Change|غيّر|Changer|Cambiar
 joins|Join|ادخل|Rejoindre|Unirse
 ncall|Next call|المكالمة الجاية|Prochain appel|Próxima llamada
@@ -563,7 +577,7 @@ e_age|You need to be 13 or older to join.|لازم تكون 13 سنة أو أك�
 e_area|Write a few words, or tap one that sounds like you.|اكتب كلمتين، أو دوس على حاجة شبهك.|Écris quelques mots ou touche une proposition.|Escribe algo o toca una opción.
 e_slot|Pick a day and a time.|اختار يوم ووقت.|Choisis un jour et une heure.|Elige un día y una hora.
 </script>
-<script src="app.js?v=31"></script>
+<script src="app.js?v=3.1.1"></script>
 <script src="native.js"></script>
 </body>
 </html>
