@@ -44,6 +44,10 @@ textarea{min-height:84px;resize:vertical}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .box{background:var(--soft);border-radius:16px;padding:16px;display:grid;gap:12px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.entry{display:flex;flex-direction:column;background:var(--clay);min-height:calc(100svh - env(safe-area-inset-top))}@media (display-mode:standalone){.entry{min-height:calc(max(100vh,var(--full,0px)) - env(safe-area-inset-top))}}.entry header{color:#fff;text-align:center;padding:8px 20px 24px;position:relative;display:grid;justify-items:center;gap:4px}.entry header .bk{position:absolute;top:8px;inset-inline-start:8px;color:#fff}.entry .et .spin{width:min(200px,24vh);margin:12px 0 0}.entry .et .ini{font-size:36px!important;line-height:1;transform:translateY(-4px)}.entry h1{font-size:34px;margin-top:6px;overflow-wrap:anywhere}.entry header p{font-size:17px;max-width:32ch;text-wrap:balance}
+.es{flex:1;display:flex;flex-direction:column;gap:16px;background:var(--card);border-radius:28px 28px 0 0;padding:26px 20px calc(14px + env(safe-area-inset-bottom))}.ef{margin-top:auto;padding-top:8px;display:grid}.ef>.lnk{justify-self:center}.fi{position:relative;margin-top:6px}.fi>.i{position:absolute;inset-inline-start:15px;top:15px;width:22px;height:22px;color:var(--mut);pointer-events:none}.entry .fi input{width:100%;min-height:52px;margin:0;border-radius:16px;font-size:17px;background:light-dark(#f2f4f8,#111214)!important;border-color:transparent!important;padding:0 14px 0 48px!important}.entry .fi:has(.ey) input{padding-right:52px!important}[dir=rtl] .entry .fi input{padding:0 48px 0 14px!important}[dir=rtl] .entry .fi:has(.ey) input{padding-left:52px!important}.entry .fi input:focus{border-color:var(--act)!important}.fi input[readonly]{color:var(--mut)}.ey{position:absolute;inset-inline-end:4px;top:4px;width:44px;height:44px;min-height:44px;padding:0;display:grid;place-items:center;color:var(--mut)}.ey .i{width:23px;height:23px}
+.entry .hint:empty,.entry .err:empty{display:none}.entry .pwf{gap:18px}.entry .vb>button{background:var(--pick);color:#fff;border-color:transparent;min-height:54px;border-radius:16px;font-size:18px;width:100%}.fg{display:block;margin-inline-start:auto;font-size:15px;min-height:44px}.entry .go{min-height:54px;border-radius:16px;font-size:18px}
+[data-pal=graphite] .entry :is(.go,.vb>button){background:light-dark(var(--pick),var(--sun));color:light-dark(#fff,#16181d)}
 </style>
 </head>
 <body>
@@ -214,7 +218,7 @@ wb|Welcome back|أهلاً برجوعك|Bon retour|Hola de nuevo
 pw|Password|الباسورد|Mot de passe|Contraseña
 show|Show|اظهر|Afficher|Mostrar
 hide|Hide|اخفي|Masquer|Ocultar
-fpw|Forgot your password, or don't have one yet?|نسيت الباسورد، أو لسه معندكش واحد؟|Mot de passe oublié, ou pas encore créé ?|¿Olvidaste tu contraseña o aún no tienes una?
+fpw|Forgot password?|نسيت الباسورد؟|Mot de passe oublié ?|¿Olvidaste tu contraseña?
 rpw|Set a new password|اعمل باسورد جديد|Nouveau mot de passe|Nueva contraseña
 rpwb|We'll send a code to your email. Then you choose a password.|هنبعتلك كود على الإيميل، وبعدها تختار باسورد.|On t'envoie un code par e-mail, puis tu choisis un mot de passe.|Te enviamos un código por correo y luego eliges una contraseña.
 spw|Create your password|اعمل الباسورد بتاعك|Crée ton mot de passe|Crea tu contraseña
@@ -225,7 +229,7 @@ pwr|At least 8 characters.|8 حروف أو أرقام على الأقل.|Au moin
 pws|Save password|احفظ الباسورد|Enregistrer|Guardar contraseña
 cpw|Change password|غيّر الباسورد|Changer le mot de passe|Cambiar contraseña
 e_pwn|Enter your password.|اكتب الباسورد.|Saisis ton mot de passe.|Escribe tu contraseña.
-e_pwx|Wrong email or password. No password yet? Use the link below.|الإيميل أو الباسورد غلط. لسه معندكش باسورد؟ دوس اللينك اللي تحت.|E-mail ou mot de passe incorrect. Pas encore de mot de passe ? Utilise le lien ci-dessous.|Correo o contraseña incorrectos. ¿Aún no tienes contraseña? Usa el enlace de abajo.
+e_pwx|Wrong email or password. Try again, or tap Forgot password.|الإيميل أو الباسورد غلط. جرّب تاني، أو دوس على نسيت الباسورد.|E-mail ou mot de passe incorrect. Réessaie, ou touche Mot de passe oublié.|Correo o contraseña incorrectos. Inténtalo de nuevo o toca ¿Olvidaste tu contraseña?
 e_pw8|Use at least 8 characters.|استخدم 8 حروف أو أرقام على الأقل.|Utilise au moins 8 caractères.|Usa al menos 8 caracteres.
 e_pww|This password is too easy to guess. Choose another.|الباسورد ده سهل يتخمّن. اختار واحد تاني.|Ce mot de passe est trop facile à deviner. Choisis-en un autre.|Esta contraseña es muy fácil de adivinar. Elige otra.
 e_pwo|To be safe, sign out, then use the forgot password link.|للأمان، اعمل تسجيل خروج، وبعدها استخدم لينك نسيت الباسورد.|Par sécurité, déconnecte-toi, puis utilise le lien mot de passe oublié.|Por seguridad, cierra sesión y usa el enlace de contraseña olvidada.
@@ -758,7 +762,7 @@ e_age|You need to be 13 or older to join.|لازم تكون 13 سنة أو أك�
 e_area|Write a few words, or tap one that sounds like you.|اكتب كلمتين، أو دوس على حاجة شبهك.|Écris quelques mots ou touche une proposition.|Escribe algo o toca una opción.
 e_slot|Pick a day and a time.|اختار يوم ووقت.|Choisis un jour et une heure.|Elige un día y una hora.
 </script>
-<script src="app.js?v=3.1.9"></script>
+<script src="app.js?v=3.1.10"></script>
 <script src="native.js"></script>
 </body>
 </html>
