@@ -1,5 +1,5 @@
-const C='urlc-1798198547044';
-self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['./','manifest.webmanifest','app.js?v=25','native.js','f/flags.woff2'])))});
+const C='urlc-1798199643140';
+self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['./','manifest.webmanifest','app.js?v=26','native.js','f/flags.woff2'])))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==location.origin)return;e.respondWith(fetch(r).then(x=>{if(x.ok){const y=x.clone();caches.open(C).then(c=>c.put(r,y))}return x}).catch(()=>caches.match(r).then(x=>x||caches.match('./'))))});
 self.addEventListener('push',e=>{let d={};try{d=e.data.json()}catch{}e.waitUntil(self.registration.showNotification(d.title||'UR Life Coach',{body:d.body||'',data:{tab:d.tab||''},tag:d.tag||'urlc',renotify:!!d.tag,icon:'f/icon-192.png',badge:'f/icon-192.png',lang:d.lang||'en',dir:d.lang==='ar'?'rtl':'ltr'}))});
