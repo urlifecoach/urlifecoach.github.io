@@ -157,6 +157,12 @@ input[type=time],input[type=date]{-webkit-appearance:none;appearance:none;displa
 @media (display-mode:standalone){html,body{height:max(100vh,var(--full,0px))}}
 .nw{display:grid;gap:2px;min-height:56px;border-radius:12px;padding:8px 10px;background:var(--bg);width:100%;text-align:center}.nw b{font-size:17px;font-weight:600}.nw small{font-size:14px;font-weight:400}
 @media (display-mode:standalone){.tabs{padding-bottom:max(20px,calc(6px + env(safe-area-inset-bottom)))!important}}
+/* Sign-up pages */
+.sgn header{padding-bottom:18px}.sgn .et{width:auto}.sgn .et .lap{width:min(150px,19vh);margin:10px 0 0}.sgn h1{font-size:30px;margin-top:4px}.entry header .mut{color:#fff;font-size:17px;margin:0!important}.entry .et .lap .ini{font-size:30px!important}
+.entry .af{display:grid;gap:18px}.eb{position:sticky;bottom:0;margin:auto -20px calc(-14px - env(safe-area-inset-bottom));padding:12px 20px calc(14px + env(safe-area-inset-bottom));background:var(--card);display:grid;gap:12px;z-index:1}.eb:not(:has(*)){display:none}.eb .err{margin:0}
+.entry :is(input:not([type=checkbox]),select,textarea),.entry .ph .sh{min-height:52px;height:auto;border-radius:16px;font-size:17px;background-color:light-dark(#f2f4f8,#111214);border-color:transparent}.entry :is(input,select,textarea):focus{border-color:var(--act)}.entry input[type=time]{height:52px}.entry .chip{min-height:50px;border-radius:16px;border-color:transparent;background:light-dark(#f2f4f8,#111214)}.entry .chip[aria-pressed=true]{background:var(--pick);color:#fff}.entry .wrap .chip{padding-inline:18px}.entry .vb input{background:var(--card);border-color:var(--line)}.entry .day .chip{min-height:76px}
+.entry .hint{min-height:0}.sgn .hint:not(:empty){margin-top:6px}
+.eb.wf{margin-bottom:-6px;padding-bottom:10px}
 </style>
 <main id="app"><div class="open"><div class="logo"><h1>UR Life Coach</h1><p>Say what's wrong. We'll plan what's next.</p></div></div></main>
 <div id="over"></div>
@@ -177,7 +183,7 @@ m_auto|Auto|تلقائي|Auto|Auto
 m_light|Light|فاتح|Clair|Claro
 m_dark|Dark|غامق|Sombre|Oscuro
 fn|First name|الاسم الأول|Prénom|Nombre
-mn|Middle name|اسم الأب|2e prénom|2.º nombre
+mn|Middle name (optional)|اسم الأب (اختياري)|2e prénom (facultatif)|2.º nombre (opcional)
 ln|Family name|اسم العيلة|Nom|Apellido
 dd|Day|اليوم|Jour|Día
 mm|Month|الشهر|Mois|Mes
@@ -617,6 +623,14 @@ cmoods|Mood|المود|Humeur|Ánimo
 fullt|Day complete|اليوم خلص|Journée terminée|Día completo
 fullb|You finished everything in your plan today.|خلصت كل اللي في خطتك النهارده.|Tu as tout fini dans ton plan aujourd'hui.|Terminaste todo tu plan de hoy.
 slow|Slow connection. Still trying...|النت بطيء. لسه بنحاول...|Connexion lente. On continue d'essayer...|Conexión lenta. Seguimos intentando...
+su1|What's your name?|اسمك إيه؟|Comment t'appelles-tu ?|¿Cómo te llamas?
+su2|What's your email?|إيميلك إيه؟|Quel est ton e-mail ?|¿Cuál es tu correo?
+su2b|You sign in with it. We send a code to check it.|هتدخل بيه. هنبعتلك كود نتأكد منه.|Il sert à te connecter. On envoie un code pour le vérifier.|Lo usas para entrar. Te enviamos un código para comprobarlo.
+su3|What's your phone number?|رقم تليفونك كام؟|Quel est ton numéro ?|¿Cuál es tu teléfono?
+su4|When were you born?|اتولدت إمتى؟|Quand es-tu né(e) ?|¿Cuándo naciste?
+su4b|You need to be 13 or older.|لازم تكون 13 سنة أو أكبر.|Il faut avoir 13 ans ou plus.|Debes tener 13 años o más.
+hi1|You're in|حسابك جاهز|C'est fait|Ya estás dentro
+hi2|Next, book your first call with your coach. It's 45 minutes, and it's free.|دلوقتي احجز أول مكالمة مع الكوتش. 45 دقيقة ومجاناً.|Réserve maintenant ton premier appel avec ton coach. 45 minutes, gratuites.|Ahora reserva tu primera llamada con tu coach. Son 45 minutos y es gratis.
 stepx|Step # of 5|خطوة # من 5|Étape # sur 5|Paso # de 5
 gets|Get started|ابدأ|Commencer|Empezar
 hvac|I already have an account|عندي حساب|J'ai déjà un compte|Ya tengo cuenta
@@ -762,7 +776,7 @@ e_age|You need to be 13 or older to join.|لازم تكون 13 سنة أو أك�
 e_area|Write a few words, or tap one that sounds like you.|اكتب كلمتين، أو دوس على حاجة شبهك.|Écris quelques mots ou touche une proposition.|Escribe algo o toca una opción.
 e_slot|Pick a day and a time.|اختار يوم ووقت.|Choisis un jour et une heure.|Elige un día y una hora.
 </script>
-<script src="app.js?v=3.1.10"></script>
+<script src="app.js?v=3.1.11"></script>
 <script src="native.js"></script>
 </body>
 </html>
