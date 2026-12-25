@@ -33,7 +33,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 button{min-height:44px;border:0;background:none;cursor:pointer;border-radius:12px;padding:8px 14px}
 :focus-visible{outline:3px solid var(--sun);outline-offset:2px;box-shadow:0 0 0 2px #16181d}
 .go{background:var(--clay);color:#fff;font-weight:600;font-size:17px;min-height:52px;width:100%}.go:disabled{opacity:.6}
-.alt{border:1.5px solid var(--line);font-weight:600}.lnk{color:var(--act);font-weight:600;padding-inline:4px}
+.alt{border:1.5px solid var(--line);font-weight:600}.pwf{display:grid;gap:16px}.lnk{color:var(--act);font-weight:600;padding-inline:4px}
 label,.lab{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
 input:not([type=checkbox]):not([type=file]):not([type=range]),select,textarea{width:100%;min-height:48px;padding:10px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg)}
 textarea{min-height:84px;resize:vertical}
@@ -176,7 +176,24 @@ signout|Sign out|تسجيل الخروج|Se déconnecter|Cerrar sesión
 chl|Choose your language|اختار لغتك|Choisis ta langue|Elige tu idioma
 how|How it works|بيشتغل إزاي|Comment ça marche|Cómo funciona
 wb|Welcome back|أهلاً برجوعك|Bon retour|Hola de nuevo
-wbb|Enter your email and we will send you a code. No password needed.|اكتب إيميلك وهنبعتلك كود. مش محتاج باسورد.|Saisis ton e-mail, on t'envoie un code. Pas de mot de passe.|Escribe tu correo y te enviamos un código. Sin contraseña.
+pw|Password|الباسورد|Mot de passe|Contraseña
+show|Show|اظهر|Afficher|Mostrar
+hide|Hide|اخفي|Masquer|Ocultar
+fpw|Forgot your password, or don't have one yet?|نسيت الباسورد، أو لسه معندكش واحد؟|Mot de passe oublié, ou pas encore créé ?|¿Olvidaste tu contraseña o aún no tienes una?
+rpw|Set a new password|اعمل باسورد جديد|Nouveau mot de passe|Nueva contraseña
+rpwb|We'll send a code to your email. Then you choose a password.|هنبعتلك كود على الإيميل، وبعدها تختار باسورد.|On t'envoie un code par e-mail, puis tu choisis un mot de passe.|Te enviamos un código por correo y luego eliges una contraseña.
+spw|Create your password|اعمل الباسورد بتاعك|Crée ton mot de passe|Crea tu contraseña
+npw|Choose a new password|اختار باسورد جديد|Choisis un nouveau mot de passe|Elige una nueva contraseña
+spwb|From now on you sign in with your email and this password.|من دلوقتي هتدخل بالإيميل والباسورد ده.|Désormais, tu te connectes avec ton e-mail et ce mot de passe.|Desde ahora entras con tu correo y esta contraseña.
+npwl|New password|الباسورد الجديد|Nouveau mot de passe|Nueva contraseña
+pwr|At least 8 characters.|8 حروف أو أرقام على الأقل.|Au moins 8 caractères.|Al menos 8 caracteres.
+pws|Save password|احفظ الباسورد|Enregistrer|Guardar contraseña
+cpw|Change password|غيّر الباسورد|Changer le mot de passe|Cambiar contraseña
+e_pwn|Enter your password.|اكتب الباسورد.|Saisis ton mot de passe.|Escribe tu contraseña.
+e_pwx|Wrong email or password. No password yet? Use the link below.|الإيميل أو الباسورد غلط. لسه معندكش باسورد؟ دوس اللينك اللي تحت.|E-mail ou mot de passe incorrect. Pas encore de mot de passe ? Utilise le lien ci-dessous.|Correo o contraseña incorrectos. ¿Aún no tienes contraseña? Usa el enlace de abajo.
+e_pw8|Use at least 8 characters.|استخدم 8 حروف أو أرقام على الأقل.|Utilise au moins 8 caractères.|Usa al menos 8 caracteres.
+e_pww|This password is too easy to guess. Choose another.|الباسورد ده سهل يتخمّن. اختار واحد تاني.|Ce mot de passe est trop facile à deviner. Choisis-en un autre.|Esta contraseña es muy fácil de adivinar. Elige otra.
+e_pwo|To be safe, sign out, then use the forgot password link.|للأمان، اعمل تسجيل خروج، وبعدها استخدم لينك نسيت الباسورد.|Par sécurité, déconnecte-toi, puis utilise le lien mot de passe oublié.|Por seguridad, cierra sesión y usa el enlace de contraseña olvidada.
 noacc|New here? Sign up|جديد هنا؟ اعمل حساب|Nouveau ? Crée un compte|¿Eres nuevo? Crea una cuenta
 sc_email|Send code to my email|ابعت كود على إيميلي|Envoyer un code à mon e-mail|Enviar código a mi correo
 ent|Enter the code|اكتب الكود|Saisis le code|Escribe el código
@@ -349,7 +366,7 @@ i_s4|Open UR Life Coach from your home screen.|افتح UR Life Coach من ال�
 i_a1|Tap the three dots at the top of Chrome.|دوس التلات نقط فوق في Chrome.|Touche les trois points en haut de Chrome.|Toca los tres puntos arriba en Chrome.
 i_a2|Tap Add to Home Screen.|دوس إضافة إلى الشاشة الرئيسية.|Touche Sur l'écran d'accueil.|Toca Añadir a pantalla de inicio.
 i_a3|Tap Install.|دوس تثبيت.|Touche Installer.|Toca Instalar.
-i_in|The first time you open it there, sign in once with a code sent to|أول مرة تفتحه من هناك، ادخل مرة واحدة بكود هيوصل على|À la première ouverture, connecte-toi une fois avec un code envoyé à|La primera vez que la abras, entra una vez con un código enviado a
+i_in|The first time you open it there, sign in once with your password and this email:|أول مرة تفتحه من هناك، ادخل مرة واحدة بالباسورد والإيميل ده:|À la première ouverture, connecte-toi une fois avec ton mot de passe et cet e-mail :|La primera vez que la abras, entra una vez con tu contraseña y este correo:
 in1|Open this in Safari|افتح الصفحة دي في Safari|Ouvre cette page dans Safari|Abre esta página en Safari
 in1a|Open this in Chrome|افتح الصفحة دي في Chrome|Ouvre cette page dans Chrome|Abre esta página en Chrome
 in2|The app cannot be installed from here. Copy the link and paste it there.|مينفعش تنزّل التطبيق من هنا. انسخ اللينك والصقه هناك.|L'app ne peut pas s'installer d'ici. Copie le lien et colle-le là-bas.|La app no se puede instalar desde aquí. Copia el enlace y pégalo allí.
@@ -527,7 +544,7 @@ e_age|You need to be 13 or older to join.|لازم تكون 13 سنة أو أك�
 e_area|Write a few words, or tap one that sounds like you.|اكتب كلمتين، أو دوس على حاجة شبهك.|Écris quelques mots ou touche une proposition.|Escribe algo o toca una opción.
 e_slot|Pick a day and a time.|اختار يوم ووقت.|Choisis un jour et une heure.|Elige un día y una hora.
 </script>
-<script src="app.js?v=25"></script>
+<script src="app.js?v=26"></script>
 <script src="native.js"></script>
 </body>
 </html>
