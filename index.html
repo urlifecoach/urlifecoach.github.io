@@ -68,7 +68,7 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-l
 .msgs{display:grid;gap:10px;align-content:end;flex:1}.msg{max-width:84%;padding:10px 14px;border-radius:16px;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--soft);justify-self:start}.msg.me{background:var(--pick);color:#fff;justify-self:end}
 .item{display:flex;gap:10px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0}
 .big{font:700 40px/1 "Barlow Semi Condensed",Cairo,sans-serif;font-variant-numeric:tabular-nums}
-.grp{background:var(--page);padding:18px 16px 30px;gap:16px}.grp section{display:grid;gap:8px}.grp section>h3,.grp section>p{padding-inline:6px}.grp section>h3{font-size:16px}.page:has(.grp) .pbar{background:var(--page)}.page .grp{padding-top:4px;gap:24px}
+#under{position:fixed;inset:0;z-index:0;overflow:hidden}#under>div{max-width:520px;margin:auto;min-height:100%;display:flex;flex-direction:column}.grp{background:var(--page);padding:18px 16px 30px;gap:16px}.grp section{display:grid;gap:8px}.grp section>h3,.grp section>p{padding-inline:6px}.grp section>h3{font-size:16px}.page:has(.grp) .pbar{background:var(--page)}.page .grp{padding-top:4px;gap:24px}
 .card{background:var(--card);border-radius:18px;overflow:hidden}.card.in,.card .in{padding:16px}.card .nav{position:relative;gap:12px;min-height:58px;padding:10px 14px;border:0;font-size:16px;justify-content:flex-start}.card .nav+*::before{content:"";position:absolute;top:0;inset-inline:60px 0;height:1px;background:var(--line)}.card .nav+.in{position:relative}.card .nav>svg{flex:none;width:18px;height:18px}.card .val{margin-inline-start:auto;text-align:end;font-weight:400;color:var(--mut);overflow-wrap:anywhere}.card .nav>svg:not(.val+svg){margin-inline-start:auto}.card .langs{margin-inline-start:auto}.card .langs select{background-color:transparent;color:inherit;border-color:var(--line)}
 .gi{flex:none;width:36px;height:36px;border-radius:11px;background:var(--soft);color:var(--act);display:grid;place-items:center}.gi svg{width:20px;height:20px;color:inherit!important}.nav.bad{color:var(--bad)}.bad .gi{color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,transparent)}
 .meh{display:grid;justify-items:center;text-align:center;gap:2px;padding-bottom:22px}.meh .lap{width:min(100%,318px);margin:-8px 0 2px}.meh .lap .file{position:absolute;inset:0;margin:auto;width:74px;height:74px}.meh .ava{width:74px;height:74px;font-size:28px;background:var(--field);color:#fff}.meh .file i{position:absolute;inset-inline-end:-5px;bottom:-3px;width:28px;height:28px;border-radius:50%;background:#fff;color:#16181d;display:grid;place-items:center}.meh .file i svg{width:16px;height:16px}.meh .fin{stroke-dasharray:46 100;stroke-dashoffset:-20}.meh h1{font-size:28px}.dof{margin-top:10px;background:var(--field);border-radius:20px;padding:6px 14px}.dof b{margin-inline-end:4px}
@@ -555,7 +555,7 @@ e_age|You need to be 13 or older to join.|لازم تكون 13 سنة أو أك�
 e_area|Write a few words, or tap one that sounds like you.|اكتب كلمتين، أو دوس على حاجة شبهك.|Écris quelques mots ou touche une proposition.|Escribe algo o toca una opción.
 e_slot|Pick a day and a time.|اختار يوم ووقت.|Choisis un jour et une heure.|Elige un día y una hora.
 </script>
-<script src="app.js?v=29"></script>
+<script src="app.js?v=30"></script>
 <script src="native.js"></script>
 </body>
 </html>
