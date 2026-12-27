@@ -79,6 +79,9 @@ main{padding:26px clamp(16px,3vw,40px) 60px;display:grid;gap:20px;align-content:
  main{padding:calc(18px + env(safe-area-inset-top)) 16px calc(92px + env(safe-area-inset-bottom))}.hd .bk{display:grid;margin-inline:-10px -8px}.cols{grid-template-columns:minmax(0,1fr);gap:20px}.chipbar{margin-inline:-16px;padding-inline:16px}.save{bottom:calc(74px + env(safe-area-inset-bottom))}#toast{bottom:auto;top:calc(12px + env(safe-area-inset-top))}#shell:not(:has(.save,.sheet,.talk))~#toast{top:auto;bottom:calc(80px + env(safe-area-inset-bottom))}
  .chatting aside{display:none}.chatting main{padding:0 16px}.talk{min-height:100dvh;margin:0}.talk .chh{margin-inline:-16px;padding:calc(8px + env(safe-area-inset-top)) 16px 8px;background:var(--card)}
  .sheet{padding:0;place-items:end stretch}.sheet>div{max-width:none;border-radius:22px 22px 0 0;max-height:92dvh;padding-bottom:calc(20px + env(safe-area-inset-bottom));animation:up .2s ease-out}}
+/* iPhone home-screen apps: dvh comes up short by the status bar (WebKit 301108), which lifted the message box */
+@media(display-mode:standalone) and (max-width:760px){.talk{min-height:max(100vh,var(--full,0px))}}
+.rep{width:100%;display:flex;align-items:center;justify-content:center;gap:8px}.rep .i{width:20px;height:20px}
 @keyframes up{from{transform:translateY(24px);opacity:.4}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 /* A phone paints the boxes it fills yellow. Cover that with our own colour. */
@@ -102,6 +105,6 @@ button:active:not(:disabled){transform:scale(.96);opacity:.82}button.nav:active:
 <body>
 <div id="shell"></div>
 <div id="toast" role="status"></div>
-<script src="desk.js?v=3.2.9"></script>
+<script src="desk.js?v=3.3.0"></script>
 </body>
 </html>
