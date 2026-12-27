@@ -59,6 +59,7 @@ button:active:not(:disabled){transform:scale(.96);opacity:.82}button.nav:active:
 .go{min-height:54px;border-radius:16px}.alt{min-height:50px;border-radius:16px}html{overscroll-behavior-y:contain}
 .sheet>div{position:relative;padding-top:26px}.sheet>div::before{content:"";position:absolute;top:9px;left:50%;width:38px;height:5px;margin-left:-19px;border-radius:3px;background:var(--line)}.sheet.up{animation:shf .2s}.sheet.up>div{animation:shu .26s cubic-bezier(.2,.8,.3,1)}@keyframes shf{from{background:#0000}}@keyframes shu{from{transform:translateY(100%)}}@media (prefers-reduced-motion:reduce){.sheet.up,.sheet.up>div{animation:none}}
 #ptr{position:fixed;z-index:4;top:env(safe-area-inset-top);left:50%;width:40px;height:40px;border-radius:50%;background:var(--card);box-shadow:0 2px 10px #0004;display:grid;place-items:center;opacity:0;pointer-events:none}#ptr svg{width:22px;height:22px;fill:none;stroke:var(--act);stroke-width:2.2;stroke-linecap:round}#ptr.on svg{animation:ptr .8s linear infinite}@keyframes ptr{to{transform:rotate(1turn)}}
+.pcl{display:flex;align-items:center;gap:12px}.pcl .tx{flex:1}.cdb{display:grid;gap:12px}.cdb label{display:none}
 .acc details+details{border-top:1px solid var(--line)}.acc summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;padding:8px 16px;cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent}.acc summary::-webkit-details-marker{display:none}.acc summary svg{width:22px;height:22px;color:var(--mut);transition:transform .2s}.acc [open] summary svg{transform:rotate(180deg)}.acc p{padding:0 16px 16px}
 </style>
 </head>
@@ -806,8 +807,11 @@ finsub|Payments, codes and your plan|الدفع والأكواد والباقة|
 coasub|Your day, your plan, how you feel|يومك وخطتك وحاسس بإيه|Ta journée, ton plan, ton humeur|Tu día, tu plan, cómo te sientes
 finb|Ask about payments, codes or your subscription. Never send a card number, PIN or password here.|اسأل عن الدفع أو الأكواد أو الاشتراك. متبعتش هنا رقم كارت أو رقم سري أبداً.|Pose tes questions sur les paiements, les codes ou l'abonnement. N'envoie jamais ici un numéro de carte, un code PIN ou un mot de passe.|Pregunta sobre pagos, códigos o tu suscripción. Nunca envíes aquí un número de tarjeta, PIN o contraseña.
 youm|You:|إنت:|Toi :|Tú:
+plans|Plans|الخطط|Formules|Planes
+msgt|Messages|الرسايل|Messages|Mensajes
+pcw|We will call you as soon as we can|هنكلمك في أقرب وقت|On t'appelle dès que possible|Te llamaremos lo antes posible
+pcx|Cancel|إلغاء|Annuler|Cancelar
 askcall|Ask us to call your phone|اطلب نكلمك تليفون|Demande-nous de t'appeler|Pide que te llamemos
-askd|Please call me on my phone. It is about: |ممكن تكلموني على التليفون؟ الموضوع: |Pouvez-vous m'appeler ? C'est à propos de : |¿Pueden llamarme por teléfono? Es sobre: 
 change|Change|غيّر|Changer|Cambiar
 joins|Join|ادخل|Rejoindre|Unirse
 ncall|Next call|المكالمة الجاية|Prochain appel|Próxima llamada
@@ -839,7 +843,7 @@ e_age|You need to be 13 or older to join.|لازم تكون 13 سنة أو أك�
 e_area|Write a few words, or tap one that sounds like you.|اكتب كلمتين، أو دوس على حاجة شبهك.|Écris quelques mots ou touche une proposition.|Escribe algo o toca una opción.
 e_slot|Pick a day and a time.|اختار يوم ووقت.|Choisis un jour et une heure.|Elige un día y una hora.
 </script>
-<script src="app.js?v=3.1.22"></script>
+<script src="app.js?v=3.1.23"></script>
 <script src="native.js"></script>
 </body>
 </html>
