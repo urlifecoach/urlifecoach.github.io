@@ -61,6 +61,7 @@ button:active:not(:disabled){transform:scale(.96);opacity:.82}button.nav:active:
 #ptr{position:fixed;z-index:4;top:env(safe-area-inset-top);left:50%;width:40px;height:40px;border-radius:50%;background:var(--card);box-shadow:0 2px 10px #0004;display:grid;place-items:center;opacity:0;pointer-events:none}#ptr svg{width:22px;height:22px;fill:none;stroke:var(--act);stroke-width:2.2;stroke-linecap:round}#ptr.on svg{animation:ptr .8s linear infinite}@keyframes ptr{to{transform:rotate(1turn)}}
 .pcl{display:flex;align-items:center;gap:12px}.pcl .tx{flex:1}.cdb{display:grid;gap:12px}.cdb label{display:none}
 .acc details+details{border-top:1px solid var(--line)}.acc summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;padding:8px 16px;cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent}.acc summary::-webkit-details-marker{display:none}.acc summary svg{width:22px;height:22px;color:var(--mut);transition:transform .2s}.acc [open] summary svg{transform:rotate(180deg)}.acc p{padding:0 16px 16px}
+.dkn{width:100%;margin-top:8px;min-height:44px}.f input:disabled{opacity:.45}
 </style>
 </head>
 <body>
@@ -637,6 +638,11 @@ svchg|Change services|غيّر الخدمات|Changer de services|Cambiar servic
 svchb|We check your request first, then your plan changes. If you remove a service, its plan ends.|بنراجع طلبك الأول، وبعدها خطتك تتغير. لو شلت خدمة، خطتها بتقف.|Nous vérifions ta demande, puis ton plan change. Si tu retires un service, son plan s'arrête.|Primero revisamos tu solicitud y luego cambia tu plan. Si quitas un servicio, su plan termina.
 svask|Sent. We will get back to you.|اتبعت. هنرد عليك.|Envoyé. Nous revenons vers toi.|Enviado. Te responderemos.
 svwait|You asked to change to|طلبت تغيّر لـ|Tu as demandé à passer à|Pediste cambiar a
+callboth|Both together|الاتنين مع بعض|Les deux ensemble|Los dos juntos
+callall|All together|الكل مع بعض|Tous ensemble|Todos juntos
+cfb3|# will be with you at this time, on|# هيكونوا معاك في المعاد ده، على|# seront avec toi à cette heure, sur|# estarán contigo a esta hora, por
+dkn|I don't know|مش عارف|Je ne sais pas|No lo sé
+dknb|That's fine. Your team will help you find out.|مفيش مشكلة. فريقك هيساعدك تعرفه.|Pas de souci. Ton équipe t'aidera à le savoir.|No pasa nada. Tu equipo te ayudará a saberlo.
 cwho|Who is the call with?|المكالمة مع مين؟|Avec qui est l'appel ?|¿Con quién es la llamada?
 wish2|Would you prefer a man or a woman?|تفضل راجل ولا ست؟|Tu préfères un homme ou une femme ?|¿Prefieres un hombre o una mujer?
 bookb2|45 minutes with your #, free. Tell them what you want to change.|45 دقيقة مع #، مجاناً. احكي عايز تغيّر إيه.|45 minutes avec ton #, gratuites. Dis ce que tu veux changer.|45 minutos con tu #, gratis. Cuenta qué quieres cambiar.
@@ -749,7 +755,7 @@ hl_mid|Some months|كام شهر|Quelques mois|Unos meses
 hl_high|More than a year|أكتر من سنة|Plus d'un an|Más de un año
 hinjq|Any injury or pain?|عندك إصابة أو وجع؟|Une blessure ou une douleur ?|¿Alguna lesión o dolor?
 hinjp|Where, and since when?|فين، ومن إمتى؟|Où, et depuis quand ?|¿Dónde y desde cuándo?
-hokt|My answers are true. My dietitian, my trainer, supervisors and the admin may read them to make my plan. My life coach cannot.|إجاباتي صحيحة. دكتور التغذية والمدرب والمشرفين والأدمن يقدروا يقروها عشان يعملوا خطتي. اللايف كوتش لأ.|Mes réponses sont vraies. Mon diététicien, mon coach sportif, les superviseurs et l'admin peuvent les lire pour faire mon plan. Mon coach de vie ne le peut pas.|Mis respuestas son ciertas. Mi dietista, mi entrenador, los supervisores y el admin pueden leerlas para hacer mi plan. Mi coach de vida no.
+hokt|My answers are true. My dietitian, my trainer, supervisors and the admin may read them to make my plan.|إجاباتي صحيحة. دكتور التغذية والمدرب والمشرفين والأدمن يقدروا يقروها عشان يعملوا خطتي.|Mes réponses sont vraies. Mon diététicien, mon coach sportif, les superviseurs et l'admin peuvent les lire pour faire mon plan.|Mis respuestas son ciertas. Mi dietista, mi entrenador, los supervisores y el admin pueden leerlas para hacer mi plan.
 e_hok|Tick the box so your team can read your answers.|علّم على المربع عشان فريقك يقدر يقرا إجاباتك.|Coche la case pour que ton équipe puisse lire tes réponses.|Marca la casilla para que tu equipo pueda leer tus respuestas.
 e_write|Write a few words where you said yes.|اكتب كام كلمة في المكان اللي قلت فيه أيوه.|Écris quelques mots là où tu as dit oui.|Escribe unas palabras donde dijiste que sí.
 savedx|Saved|اتحفظ|Enregistré|Guardado
@@ -984,7 +990,7 @@ e_age|You need to be 13 or older to join.|لازم تكون 13 سنة أو أك�
 e_area|Write a few words, or tap one that sounds like you.|اكتب كلمتين، أو دوس على حاجة شبهك.|Écris quelques mots ou touche une proposition.|Escribe algo o toca una opción.
 e_slot|Pick a day and a time.|اختار يوم ووقت.|Choisis un jour et une heure.|Elige un día y una hora.
 </script>
-<script src="app.js?v=3.2.6"></script>
+<script src="app.js?v=3.2.7"></script>
 <script src="native.js"></script>
 </body>
 </html>
