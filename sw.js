@@ -1,5 +1,5 @@
-const C='urlc-1798536239304';
-self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['./','manifest.webmanifest','app.js?v=3.3.2','native.js','f/flags.woff2'].map(x=>new Request(x,{cache:'reload'})))))});
+const C='urlc-1798548479450';
+self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['./','manifest.webmanifest','app.js?v=3.4.0','native.js','f/flags.woff2'].map(x=>new Request(x,{cache:'reload'})))))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 const net=(r,key)=>fetch(r).then(x=>{if(x.ok){const y=x.clone();caches.open(C).then(c=>c.put(key||r,y))}return x});
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==location.origin)return;
