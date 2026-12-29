@@ -19,7 +19,7 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}body{margin:0;background:var(--page);color:var(--ink);font:16px/1.45 Barlow,Cairo,system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}body.lock{overflow:hidden}
 h1,h2,h3{font-family:"Barlow Semi Condensed",Cairo,sans-serif;margin:0;line-height:1.15}h1{font-size:32px}h2{font-size:20px}p{margin:0}
-.mut{color:var(--mut);font-size:14px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.trt{overflow-x:auto}.trt table{width:100%;border-collapse:collapse;font-size:15px}.trt th,.trt td{text-align:start;padding:9px 8px 9px 0;border-bottom:1px solid var(--line);white-space:nowrap}.trt th{color:var(--mut);font-weight:500;font-size:13px}.trt .ok{color:light-dark(#0f6b52,#6fdcb8);font-weight:600}.trt .no{color:var(--bad);font-weight:600}.trp{display:grid;gap:12px;background:light-dark(#e4f8f2,#12382f);border-radius:16px;padding:16px}.trp .code{font-size:27px;letter-spacing:.04em;user-select:all;-webkit-user-select:all}.mut{color:var(--mut);font-size:14px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 button,input,select,textarea{font:inherit;color:inherit}button,a{-webkit-tap-highlight-color:transparent}
 button,a.btn,.btnf{min-height:46px;border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:8px 16px;cursor:pointer;font-weight:600}a.btn,.btnf{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;color:inherit;position:relative}
 button:active:not(:disabled){filter:brightness(.95)}button:disabled{opacity:.55;cursor:default}
@@ -105,6 +105,6 @@ button:active:not(:disabled){transform:scale(.96);opacity:.82}button.nav:active:
 <body>
 <div id="shell"></div>
 <div id="toast" role="status"></div>
-<script src="desk.js?v=3.4.0"></script>
+<script src="desk.js?v=3.4.1"></script>
 </body>
 </html>
