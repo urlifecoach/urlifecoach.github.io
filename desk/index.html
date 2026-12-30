@@ -52,7 +52,7 @@ main{padding:26px clamp(16px,3vw,40px) 60px;display:grid;gap:20px;align-content:
 .seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;background:light-dark(#e3e7f0,#24272e);border-radius:14px;padding:3px}.seg button{border:0;background:none;min-height:40px;border-radius:11px;padding:4px;font-size:15px}.seg [aria-pressed=true]{background:light-dark(#fff,#454b57);box-shadow:0 1px 3px #0002}.seg i{font-style:normal;font-size:12.5px;background:var(--blue);color:#fff;border-radius:10px;padding:1px 7px;margin-inline-start:6px}
 .chipbar{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*clamp(16px,3vw,40px));padding:2px clamp(16px,3vw,40px)}.chipbar button{flex:none;min-height:40px;border-radius:20px;padding:4px 15px;font-size:15px}.chipbar bdi{opacity:.7}.chipbar [aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
 .srch{position:relative}.srch .i{position:absolute;inset-inline-start:13px;top:12px;color:var(--mut)}.srch input{margin:0;padding-inline-start:44px;background:var(--card)}
-.panel{background:var(--soft);border-radius:16px;padding:16px;display:grid;gap:10px}.panel.warn{background:light-dark(#fdeceA,#3d1a17);gap:4px}
+.cimg{width:100%;max-height:340px;object-fit:contain;border-radius:12px;background:var(--line)}section>.panel+.panel{margin-top:12px}.panel{background:var(--soft);border-radius:16px;padding:16px;display:grid;gap:10px}.panel.warn{background:light-dark(#fdeceA,#3d1a17);gap:4px}
 .nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:14px 4px}.nums div{text-align:center;font-size:14px;color:var(--mut)}.nums b{display:block;font:700 30px/1.1 "Barlow Semi Condensed",sans-serif;color:var(--ink)}
 .hero{background:var(--blue);color:#fff;border-radius:20px;padding:18px 20px}.hero>b{display:block;font:700 42px/1.1 "Barlow Semi Condensed",sans-serif}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px;padding-top:12px;border-top:1px solid #ffffff40;font-size:14px}.three b{display:block;font:700 24px/1.1 "Barlow Semi Condensed",sans-serif}
 .pho{max-width:560px;width:100%}.pho img{display:block;width:100%;max-height:52vh;object-fit:contain;background:#0c0d0f}.pho .no{min-height:220px;display:grid;place-items:center;color:var(--mut)}.pho .in{display:grid;gap:14px}.pho.sml img{max-height:240px;object-fit:cover}
@@ -105,6 +105,6 @@ button:active:not(:disabled){transform:scale(.96);opacity:.82}button.nav:active:
 <body>
 <div id="shell"></div>
 <div id="toast" role="status"></div>
-<script src="desk.js?v=3.4.1"></script>
+<script src="desk.js?v=3.5.0"></script>
 </body>
 </html>
