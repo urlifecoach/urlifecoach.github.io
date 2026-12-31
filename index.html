@@ -197,6 +197,7 @@ input:-webkit-autofill-and-obscured{-webkit-text-fill-color:light-dark(#16181d,#
 [data-pal=calm] .a_study{--c:#b5492f}[data-pal=calm] .a_fit{--c:#2f6b61}[data-pal=calm] .a_life{--c:#8f6a1a}[data-pal=calm] .a_habit{--c:#4a5568}[data-pal=calm] .a_work{--c:#b5492f}[data-pal=calm] .wat .a_life{--c:#3a6b8a}[data-pal=calm] .chw b{font-size:18px}
 [data-pal=calm] .entry :is(input:not([type=checkbox]),select,textarea),[data-pal=calm] .entry .ph .sh{background-color:light-dark(#f5ecdf,#0f1a17)!important}[data-pal=calm] .entry .chip:not([aria-pressed=true]){background:light-dark(#f5ecdf,#0f1a17)}[data-pal=calm] .entry{--fill:light-dark(#f5ecdf,#0f1a17)}
 [data-pal=graphite] .go,[data-pal=calm] .go{background:var(--go);color:var(--gotx)}.wkc>.row:first-child{justify-content:space-between}
+/* 3.8.0 */.wtc{display:grid;gap:16px}.wtc h2{font-size:52px;line-height:1}.wtc .wtd{font-size:18px;font-weight:600;margin-top:4px}.exm{opacity:.5}.meh .lap>div{display:grid;place-items:center}
 /* 3.7.0 */.cis1{display:grid;gap:8px;justify-items:start}.cis1 h2{font-size:30px}.cis1 p{font-size:18px}.nav .tx small{white-space:normal}.entry .et .lap .ini svg{width:44px;height:44px}
 /* 3.6.0 */
 .cartb .i{width:24px;height:24px;flex:none}.wgs .chip:has(bdi){font-size:15.500px}.stp [data-a=exwt][aria-checked=true]>span:last-child{text-decoration:none!important;color:inherit!important;opacity:1!important}
@@ -1087,6 +1088,17 @@ su4|When were you born?|اتولدت إمتى؟|Quand es-tu né(e) ?|¿Cuándo n
 su4b|You need to be 13 or older.|لازم تكون 13 سنة أو أكبر.|Il faut avoir 13 ans ou plus.|Debes tener 13 años o más.
 hi1|You're in|حسابك جاهز|C'est fait|Ya estás dentro
 hi2|Now pick the plan you want. After it, a few questions and your first call. It's 45 minutes, and it's free.|دلوقتي اختار الخطة اللي عايزها. بعدها كام سؤال وأول مكالمة. 45 دقيقة ومجاناً.|Choisis maintenant ta formule. Ensuite, quelques questions et ton premier appel. 45 minutes, gratuites.|Ahora elige tu plan. Después, unas preguntas y tu primera llamada. Son 45 minutos y es gratis.
+wt_t|Your day starts after your call|يومك بيبدأ بعد المكالمة|Ta journée commence après l'appel|Tu día empieza después de la llamada
+wt_b|After the call your team writes your plan, and this page fills up. Until then, look around the app.|بعد المكالمة فريقك بيكتب خطتك، والصفحة دي بتتملي. لحد ساعتها، لف في الأبلكيشن وشوفه.|Après l'appel, ton équipe écrit ton plan et cette page se remplit. En attendant, visite l'app.|Después de la llamada tu equipo escribe tu plan y esta página se llena. Mientras tanto, mira la app.
+wt_ex|An example of your day|مثال ليومك|Un exemple de ta journée|Un ejemplo de tu día
+wt_pt|Your plan comes after your call|خطتك بتيجي بعد المكالمة|Ton plan arrive après l'appel|Tu plan llega después de la llamada
+wt_pb|Here is what your team will put on this page.|ده اللي فريقك هيحطه في الصفحة دي.|Voici ce que ton équipe mettra ici.|Esto es lo que tu equipo pondrá aquí.
+wt_eat|Your meals, how to cook them, and a shopping list|وجباتك وطريقة عملها وقايمة المشتريات|Tes repas, les recettes et la liste de courses|Tus comidas, cómo cocinarlas y la lista de compras
+wt_gym|Your exercises, for home or the gym|تمارينك، في البيت أو الجيم|Tes exercices, à la maison ou en salle|Tus ejercicios, en casa o en el gimnasio
+wt_goal|What you want to reach, and how close you are|اللي عايز توصله، وقربت منه قد إيه|Ce que tu veux atteindre, et où tu en es|Lo que quieres lograr y cuánto te falta
+wt_day|Your tasks and their times|مهامك ومواعيدها|Tes tâches et leurs horaires|Tus tareas y sus horas
+wt_cal|Every day you did, month by month|كل يوم عملته، شهر بشهر|Chaque jour accompli, mois par mois|Cada día que cumpliste, mes a mes
+wt_msg|Your team's chats open here when your plan starts.|الشات مع فريقك بيفتح هنا لما خطتك تبدأ.|Les discussions avec ton équipe s'ouvrent ici quand ton plan commence.|Los chats con tu equipo se abren aquí cuando empieza tu plan.
 rq_t|Ready to start?|جاهز تبدأ؟|On commence ?|¿Empezamos?
 rq_b|# short pages. Your team reads your answers before your first call.|# صفحات قصيرة. فريقك بيقرا إجاباتك قبل أول مكالمة.|# pages courtes. Ton équipe lit tes réponses avant ton premier appel.|# páginas cortas. Tu equipo lee tus respuestas antes de tu primera llamada.
 rq_go|Start the questions|ابدأ الأسئلة|Commencer les questions|Empezar las preguntas
@@ -1275,7 +1287,7 @@ e_age|You need to be 13 or older to join.|لازم تكون 13 سنة أو أك�
 e_area|Write a few words, or tap one that sounds like you.|اكتب كلمتين، أو دوس على حاجة شبهك.|Écris quelques mots ou touche une proposition.|Escribe algo o toca una opción.
 e_slot|Pick a day and a time.|اختار يوم ووقت.|Choisis un jour et une heure.|Elige un día y una hora.
 </script>
-<script src="app.js?v=3.7.3"></script>
+<script src="app.js?v=3.8.0"></script>
 <script src="native.js"></script>
 </body>
 </html>
