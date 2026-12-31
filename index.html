@@ -197,6 +197,15 @@ input:-webkit-autofill-and-obscured{-webkit-text-fill-color:light-dark(#16181d,#
 [data-pal=calm] .a_study{--c:#b5492f}[data-pal=calm] .a_fit{--c:#2f6b61}[data-pal=calm] .a_life{--c:#8f6a1a}[data-pal=calm] .a_habit{--c:#4a5568}[data-pal=calm] .a_work{--c:#b5492f}[data-pal=calm] .wat .a_life{--c:#3a6b8a}[data-pal=calm] .chw b{font-size:18px}
 [data-pal=calm] .entry :is(input:not([type=checkbox]),select,textarea),[data-pal=calm] .entry .ph .sh{background-color:light-dark(#f5ecdf,#0f1a17)!important}[data-pal=calm] .entry .chip:not([aria-pressed=true]){background:light-dark(#f5ecdf,#0f1a17)}[data-pal=calm] .entry{--fill:light-dark(#f5ecdf,#0f1a17)}
 [data-pal=graphite] .go,[data-pal=calm] .go{background:var(--go);color:var(--gotx)}.wkc>.row:first-child{justify-content:space-between}
+/* 3.6.0 */
+.cartb .i{width:24px;height:24px;flex:none}.wgs .chip:has(bdi){font-size:15.500px}.stp [data-a=exwt][aria-checked=true]>span:last-child{text-decoration:none!important;color:inherit!important;opacity:1!important}
+.wbar{height:14px;border-radius:8px}.wbar i{background:#2f6fde;border-radius:8px;transition:width .25s}.wsz{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.wsz button{display:grid;justify-items:center;gap:2px;padding:10px 2px 8px;border-radius:14px;background:var(--soft);border:2px solid transparent}.wsz button[aria-pressed=true]{border-color:var(--act);background:var(--card)}.wsz svg{width:27px;height:38px;fill:none;stroke:currentColor;stroke-width:1.600;stroke-linejoin:round}.wsz .wf{fill:#2f6fde;stroke:none;opacity:.85}.wsz b{font-size:14px;font-weight:600}.wsz small{font-size:12px;color:var(--mut);font-weight:400;white-space:nowrap}
+.chat .msg .vn,.vn{display:flex;flex-direction:row;align-items:center;gap:10px;min-width:210px;padding:2px 0}.vn>button{flex:none;width:38px;height:38px;min-height:0;border-radius:50%;padding:0;background:var(--act);color:var(--card);display:grid;place-items:center}.msg.me .vn>button{background:#fff;color:var(--pick)}.vn .i{width:20px;height:20px}.vn small{display:inline!important;margin:0!important;font-variant-numeric:tabular-nums}.chat .msg .wv,.wv{flex:1;display:flex;flex-direction:row;align-items:center;gap:2.500px;height:28px}.wv u{flex:1;max-width:3.500px;border-radius:2px;background:currentColor;opacity:.35}.wv u.on{opacity:1}.vn.gone{min-width:0;opacity:.75;font-size:15px}.vn.gone i{font-style:italic}
+.chatbar form .mic,.chatbar form.has .snd.mic{display:none}.chatbar form:not(.has) .mic{display:grid}.chatbar form:not(.has) .snd:not(.mic):has(+.mic){display:none}.vrec{gap:10px;background:var(--card);border-radius:28px;padding:4px 4px 4px 8px}[dir=rtl] .vrec{padding:4px 8px 4px 4px}.vrec span{flex:1;display:flex;align-items:center;gap:9px;font-variant-numeric:tabular-nums;font-weight:600}.vrec em{font-style:normal;font-weight:400;color:var(--mut);font-size:14px}.dot{width:11px;height:11px;border-radius:50%;background:var(--bad);flex:none}.dot.on{animation:dotp 1.2s infinite}@keyframes dotp{50%{opacity:.25}}.vrec .xb{color:var(--bad)}
+.cartb,.hw{display:flex;align-items:center;justify-content:center;gap:9px}.hw{justify-content:flex-start;padding:0;min-height:44px}.hw .i{width:22px;height:22px}.ckl{margin:0;padding-inline-start:22px;display:grid;gap:6px}.qt{font-size:14px;max-width:40%;text-align:end;overflow-wrap:anywhere}.stp [aria-checked=true]+.qt{opacity:.6}.wal2{display:grid;place-items:center;text-decoration:none;color:inherit}
+.exw{justify-content:flex-start!important;gap:12px}.exw b{font-weight:600}.stack1{display:grid;gap:10px}.exl{list-style:none;margin:0;padding:0;display:grid;gap:8px}.exl li{display:flex;gap:10px;align-items:center}.exl .i{width:20px;height:20px;color:var(--ok)}.exs1{width:100%;justify-content:flex-start;gap:12px;text-align:start}
+.rch{display:grid;gap:10px;justify-items:stretch}.rch>.row{justify-content:space-between}.rch h1{font-size:26px;flex:1}.rcm{padding:0}.rcm button{color:#fff}.rcm b{font-size:16px;font-weight:600}.rch .lap{max-width:300px;margin-inline:auto;width:100%}.nm3{display:grid;grid-template-columns:.8fr 1fr 1.2fr;gap:8px;text-align:center}.nm3 b{display:block;font:700 23px/1.2 var(--head),Cairo,sans-serif}.nm3 small{color:var(--mut);font-size:13.500px}.wk .full1{background:var(--ok)!important}.rcp{display:block;width:min(62%,240px);aspect-ratio:9/16;border-radius:18px;margin-inline:auto;background:var(--clay)}.idl .st{flex:none;font-size:13px}
+.page>.top .cib{flex:none}
 </style>
 <main id="app"><div class="open"><div class="logo"><h1>UR Life Coach</h1><p>Say what's wrong. We'll plan what's next.</p></div></div></main>
 <div id="over"></div>
@@ -269,7 +278,116 @@ w6|URC and Plus|URC و Plus|URC et Plus|URC y Plus
 w6b|URC: your daily life routine, chat with your coach and 1 call a month. Plus: everything in URC and 4 calls a month.|URC: روتين حياتك اليومي، وشات مع الكوتش، ومكالمة واحدة في الشهر. Plus: كل اللي في URC و4 مكالمات في الشهر.|URC : ta routine quotidienne, le chat avec ton coach et 1 appel par mois. Plus : tout URC et 4 appels par mois.|URC: tu rutina diaria, chat con tu coach y 1 llamada al mes. Plus: todo lo de URC y 4 llamadas al mes.
 w7|Your privacy|خصوصيتك|Ta vie privée|Tu privacidad
 w9|Plans and prices|الخطط والأسعار|Formules et prix|Planes y precios
-w9b|Dietitian, Personal trainer, Life coach and URC are free for the first month, once per phone number. No card needed. URC Plus is paid from the first month and adds weekly calls and a therapist session. Nothing renews by itself.|دكتور التغذية والمدرب الشخصي واللايف كوتش وURC أول شهر فيهم ببلاش، مرة واحدة لكل رقم موبايل. مش محتاج كارت. URC Plus بتتدفع من أول شهر، وفيها مكالمة كل أسبوع وجلسة مع معالج نفسي. مفيش تجديد تلقائي.|Diététicien, Coach sportif, Coach de vie et URC sont gratuits le premier mois, une fois par numéro. Sans carte. URC Plus est payant dès le premier mois et ajoute des appels chaque semaine et une séance avec un thérapeute. Rien ne se renouvelle tout seul.|Dietista, Entrenador, Coach de vida y URC son gratis el primer mes, una vez por número. Sin tarjeta. URC Plus se paga desde el primer mes y añade llamadas semanales y una sesión con un terapeuta. Nada se renueva solo.
+w9b|For the first # people, Dietitian, Personal trainer, Life coach and URC are free for the first month, once per phone number. No card needed. URC Plus is paid from the first month and adds weekly calls and a therapist session. Nothing renews by itself.|لأول # شخص، دكتور التغذية والمدرب الشخصي واللايف كوتش وURC أول شهر فيهم ببلاش، مرة واحدة لكل رقم موبايل. مش محتاج كارت. URC Plus مدفوع من أول شهر وبيزود مكالمات كل أسبوع وجلسة مع معالج نفسي. مفيش حاجة بتتجدد لوحدها.|Pour les # premières personnes, Diététicien, Coach sportif, Coach de vie et URC sont gratuits le premier mois, une fois par numéro. Sans carte. URC Plus est payant dès le premier mois et ajoute des appels chaque semaine et une séance avec un thérapeute. Rien ne se renouvelle tout seul.|Para las primeras # personas, Dietista, Entrenador, Coach de vida y URC son gratis el primer mes, una vez por número. Sin tarjeta. URC Plus se paga desde el primer mes y añade llamadas semanales y una sesión con un terapeuta. Nada se renueva solo.
+w9c|You choose the plan and see its price first. The first call is free on every plan. You pay after it, and nothing renews by itself.|بتختار الخطة وبتشوف سعرها الأول. أول مكالمة ببلاش في كل الخطط. بتدفع بعدها، ومفيش حاجة بتتجدد لوحدها.|Tu choisis le plan et tu vois son prix. Le premier appel est gratuit. Tu paies ensuite, et rien ne se renouvelle tout seul.|Eliges el plan y ves su precio. La primera llamada es gratis. Pagas después, y nada se renueva solo.
+litre|litres|لتر|litres|litros
+mlu|ml|مل|ml|ml
+w_of|# of @|# من @|# sur @|# de @
+w_q|Cup or bottle|كوباية ولا إزازة|Verre ou bouteille|Vaso o botella
+w_cup|Cup|كوباية|Verre|Vaso
+w_s|Small|صغيرة|Petite|Pequeña
+w_m|Medium|وسط|Moyenne|Mediana
+w_l|Big|كبيرة|Grande|Grande
+w_goal|Water for the day|مية اليوم|Eau de la journée|Agua del día
+vnote|Voice note|رسالة صوتية|Message vocal|Nota de voz
+v_go|Record a voice note|سجّل رسالة صوتية|Enregistrer un message vocal|Grabar una nota de voz
+v_rec|Recording, up to 2 minutes|بيسجّل، لحد دقيقتين|Enregistrement, 2 minutes maximum|Grabando, hasta 2 minutos
+v_full|2 minutes, ready to send|دقيقتين، جاهزة تتبعت|2 minutes, prêt à envoyer|2 minutos, lista para enviar
+v_del|Delete the recording|امسح التسجيل|Supprimer l'enregistrement|Borrar la grabación
+v_play|Play|شغّل|Écouter|Reproducir
+v_pause|Pause|وقّف|Pause|Pausar
+v_gone|Voice note, deleted after 30 days|رسالة صوتية، اتمسحت بعد 30 يوم|Message vocal, supprimé après 30 jours|Nota de voz, borrada a los 30 días
+v_bad|The voice note did not work. Try again.|الرسالة الصوتية منفعتش. جرب تاني.|Le message vocal n'a pas marché. Réessaie.|La nota de voz no funcionó. Inténtalo de nuevo.
+v_mic|Allow the microphone for UR Life Coach in your phone's Settings.|اسمح للمايك لـ UR Life Coach من إعدادات موبايلك.|Autorise le micro pour UR Life Coach dans les réglages.|Permite el micrófono para UR Life Coach en los ajustes.
+e_long|This is too long.|ده طويل زيادة.|C'est trop long.|Es demasiado largo.
+sh_btn|Shopping list, # to buy|قايمة المشتريات، # هتشتريهم|Liste de courses, # à acheter|Lista de compras, # por comprar
+sh_all|You have everything at home|كل حاجة عندك في البيت|Tu as tout à la maison|Tienes todo en casa
+sh_t|Shopping list|قايمة المشتريات|Liste de courses|Lista de compras
+sh_b|For this week. Tick what you already have at home.|للأسبوع ده. علّم على اللي عندك في البيت.|Pour cette semaine. Coche ce que tu as déjà.|Para esta semana. Marca lo que ya tienes en casa.
+sh_buy|To buy|هتشتري|À acheter|Por comprar
+sh_home|At home|عندك في البيت|À la maison|En casa
+sh_wa|Send the list on WhatsApp|ابعت القايمة على الواتساب|Envoyer la liste sur WhatsApp|Enviar la lista por WhatsApp
+ck_how|How to cook it|تتعمل إزاي|Comment le cuisiner|Cómo cocinarlo
+ck_min|# minutes|# دقيقة|# minutes|# minutos
+ex_t|Exam mode|وضع الامتحانات|Mode examens|Modo exámenes
+ex_s|Ask for a lighter plan|اطلب خطة أخف|Demande un plan plus léger|Pide un plan más ligero
+ex_b|Exams coming? Ask for a lighter plan until they are over.|عندك امتحانات؟ اطلب خطة أخف لحد ما تخلص.|Des examens bientôt ? Demande un plan plus léger jusqu'à la fin.|¿Tienes exámenes? Pide un plan más ligero hasta que terminen.
+ex_f|First exam|أول امتحان|Premier examen|Primer examen
+ex_l|Last exam|آخر امتحان|Dernier examen|Último examen
+ex_q|What should change?|إيه اللي يتغير؟|Que faut-il changer ?|¿Qué debe cambiar?
+ex_study|Study times first|وقت المذاكرة الأول|Les révisions d'abord|Primero las horas de estudio
+ex_sleep|Earlier sleep before an exam|نوم بدري قبل الامتحان|Dormir plus tôt avant un examen|Dormir antes la noche previa
+ex_short|Shorter workouts|تمارين أقصر|Séances plus courtes|Entrenamientos más cortos
+ex_fewer|Fewer workouts|تمارين أقل|Moins de séances|Menos entrenamientos
+ex_home|Workouts at home only|تمارين في البيت بس|Séances à la maison seulement|Entrenar solo en casa
+ex_meals|Quicker meals|وجبات أسرع|Repas plus rapides|Comidas más rápidas
+ex_n|Anything else? You can leave it empty|حاجة تانية؟ ممكن تسيبها فاضية|Autre chose ? Tu peux laisser vide|¿Algo más? Puedes dejarlo vacío
+ex_to|Your request goes to|طلبك بيروح لـ|Ta demande va à|Tu solicitud va a
+ex_send|Send request|ابعت الطلب|Envoyer la demande|Enviar solicitud
+ex_f2|Nothing changes until they answer you.|مفيش حاجة بتتغير لحد ما يردوا عليك.|Rien ne change avant leur réponse.|Nada cambia hasta que te respondan.
+ex_w|Waiting for an answer|مستنيين الرد|En attente d'une réponse|Esperando respuesta
+ex_until|Until #|لحد #|Jusqu'au #|Hasta el #
+ex_on|Exam mode is on|وضع الامتحانات شغال|Le mode examens est activé|El modo exámenes está activo
+ex_onb|Your team is making the plan lighter. Look at Today and Plan for what changed.|فريقك بيخفف الخطة. شوف اللي اتغير في النهارده والخطة.|Ton équipe allège le plan. Regarde les changements dans Aujourd'hui et Plan.|Tu equipo está aligerando el plan. Mira los cambios en Hoy y Plan.
+ex_rep|The answer|الرد|La réponse|La respuesta
+ex_no|Your last request was not accepted|طلبك الأخير متقبلش|Ta dernière demande n'a pas été acceptée|Tu última solicitud no fue aceptada
+ex_nob|Write to your team if you want to talk about it.|اكتب لفريقك لو حابب تتكلم فيه.|Écris à ton équipe si tu veux en parler.|Escribe a tu equipo si quieres hablarlo.
+ex_stop|Turn exam mode off|اقفل وضع الامتحانات|Arrêter le mode examens|Desactivar el modo exámenes
+ex_take|Take the request back|اسحب الطلب|Retirer la demande|Retirar la solicitud
+e_exd|Choose the first and the last exam day, up to 60 days.|اختار أول يوم وآخر يوم امتحان، لحد 60 يوم.|Choisis le premier et le dernier jour, 60 jours maximum.|Elige el primer y el último día, hasta 60 días.
+e_exw|Choose at least one thing to change.|اختار حاجة واحدة على الأقل تتغير.|Choisis au moins une chose à changer.|Elige al menos una cosa que cambiar.
+fromto|# to @|من # لـ @|du # au @|del # al @
+hm|#h @m|# س @ د|# h @|#h @m
+rc_t|Your week|أسبوعك|Ta semaine|Tu semana
+rc_s|Tasks, water, sleep and your best day|المهام والمية والنوم وأحسن يوم|Tâches, eau, sommeil et meilleur jour|Tareas, agua, sueño y tu mejor día
+rc_ready|Your week is ready|أسبوعك جاهز|Ta semaine est prête|Tu semana está lista
+rc_see|See my week|شوف أسبوعي|Voir ma semaine|Ver mi semana
+rc_prev|Week before|الأسبوع اللي قبله|Semaine d'avant|Semana anterior
+rc_next|Week after|الأسبوع اللي بعده|Semaine d'après|Semana siguiente
+rc_done|tasks done|مهمة خلصت|tâches faites|tareas hechas
+rc_sofar|So far. The full week comes on Friday at 18:00.|لحد دلوقتي. الأسبوع كامل بيظهر الجمعة الساعة 18:00.|Pour l'instant. La semaine complète arrive vendredi à 18:00.|Hasta ahora. La semana completa llega el viernes a las 18:00.
+rc_sl|sleep a night|نوم في الليلة|de sommeil par nuit|de sueño por noche
+rc_best|Best day|أحسن يوم|Meilleur jour|Mejor día
+rc_all|You did everything.|عملت كل حاجة.|Tu as tout fait.|Hiciste todo.
+rc_of|You did # of @.|عملت # من @.|Tu en as fait # sur @.|Hiciste # de @.
+rc_from|From #|من #|De la part de #|De #
+rc_none|Nothing here yet. Do one task and it shows up.|مفيش حاجة هنا لسه. اعمل مهمة واحدة وهتظهر.|Rien ici pour l'instant. Fais une tâche et elle apparaît.|Aún no hay nada. Haz una tarea y aparecerá.
+rc_sh|Share your week|شارك أسبوعك|Partager ta semaine|Comparte tu semana
+rc_my|My week|أسبوعي|Ma semaine|Mi semana
+rc_never|Your tasks, weight and your team's words are never on the picture.|مهامك ووزنك وكلام فريقك عمرهم ما بيظهروا في الصورة.|Tes tâches, ton poids et les mots de ton équipe ne sont jamais sur l'image.|Tus tareas, tu peso y las palabras de tu equipo nunca salen en la imagen.
+rc_go|Share|شارك|Partager|Compartir
+id_t|Suggest a feature|اقترح حاجة نضيفها|Proposer une idée|Sugerir una función
+id_b|What would make the app better for you?|إيه اللي يخلي التطبيق أحسن ليك؟|Qu'est-ce qui rendrait l'app meilleure pour toi ?|¿Qué haría que la app fuera mejor para ti?
+id_l|Your idea|فكرتك|Ton idée|Tu idea
+id_p|For example: let me move a task to tomorrow|مثلاً: أقدر أنقل مهمة لبكرة|Par exemple : déplacer une tâche à demain|Por ejemplo: mover una tarea a mañana
+id_a|What is it about?|عن إيه؟|Ça concerne quoi ?|¿De qué trata?
+id_plan|My plan|خطتي|Mon plan|Mi plan
+id_food|Food|الأكل|Repas|Comida
+id_gym|Workouts|التمارين|Séances|Entrenamientos
+id_msgs|Messages|الرسايل|Messages|Mensajes
+id_circle|UR Circle|UR Circle|UR Circle|UR Circle
+id_other|Something else|حاجة تانية|Autre chose|Otra cosa
+id_h|What you sent before|اللي بعته قبل كده|Tes idées envoyées|Lo que enviaste antes
+id_s_new|We are reading it|بنقراها|En lecture|La estamos leyendo
+id_s_plan|We plan to add it|ناويين نضيفها|Prévue|Pensamos añadirla
+id_s_done|Added|اتضافت|Ajoutée|Añadida
+id_s_no|Not now|مش دلوقتي|Pas maintenant|Ahora no
+id_ok|Thank you. We read every idea.|شكراً. بنقرا كل فكرة.|Merci. Nous lisons chaque idée.|Gracias. Leemos cada idea.
+e_idea|Write your idea first.|اكتب فكرتك الأول.|Écris d'abord ton idée.|Escribe primero tu idea.
+e_idm|You sent 5 ideas today. Send more tomorrow.|بعت 5 أفكار النهارده. ابعت تاني بكرة.|Tu as envoyé 5 idées aujourd'hui. Reviens demain.|Enviaste 5 ideas hoy. Envía más mañana.
+ci_msgs|Messages|الرسايل|Messages|Mensajes
+ci_msg|Message|ابعت رسالة|Écrire|Enviar mensaje
+ci_hello|Say hello|قول أهلاً|Dis bonjour|Saluda
+ci_nof1|No friends yet|مفيش أصحاب لسه|Pas encore d'amis|Aún no tienes amigos
+ci_nof2|Add someone from their post. When they accept, you can write to each other here.|ضيف حد من البوست بتاعه. لما يقبل هتقدروا تكتبوا لبعض هنا.|Ajoute quelqu'un depuis sa publication. Vous pourrez vous écrire ici.|Agrega a alguien desde su publicación. Cuando acepte, podrán escribirse aquí.
+ci_priv|Only the two of you read this. If one of you reports a message, our team sees that message.|محدش بيقرا ده غيركم إنتو الاتنين. لو حد فيكم بلّغ عن رسالة، فريقنا بيشوف الرسالة دي بس.|Vous seuls lisez ceci. Si l'un de vous signale un message, notre équipe voit ce message.|Solo ustedes dos leen esto. Si uno reporta un mensaje, nuestro equipo ve ese mensaje.
+ci_page|See profile|شوف الصفحة|Voir le profil|Ver perfil
+ci_nopal|You can write to each other only while you are friends.|تقدروا تكتبوا لبعض طول ما إنتو أصحاب بس.|Vous pouvez vous écrire seulement si vous êtes amis.|Solo pueden escribirse mientras sean amigos.
+ci_seen|seen|اتشافت|vu|visto
+ci_uns|Unsend|امسحها من عند الاتنين|Annuler l'envoi|Anular el envío
+ci_unsb|The message disappears for both of you.|الرسالة هتختفي من عندكم إنتو الاتنين.|Le message disparaît pour vous deux.|El mensaje desaparece para los dos.
+ci_repm|Report this message?|تبلّغ عن الرسالة دي؟|Signaler ce message ?|¿Reportar este mensaje?
+ci_repm2|Our team sees this message only. We do not tell them it was you.|فريقنا هيشوف الرسالة دي بس. ومش بنقول إن إنت اللي بلّغت.|Notre équipe ne voit que ce message. Nous ne disons pas que c'est toi.|Nuestro equipo solo ve este mensaje. No decimos que fuiste tú.
 w7b|Each person on your team sees only what they need. Your life coach never sees your health answers or body numbers. Privacy, below, says exactly who sees what. You can delete your account any time.|كل واحد في فريقك بيشوف اللي محتاجه بس. اللايف كوتش مش بيشوف إجاباتك عن صحتك ولا مقاساتك. صفحة الخصوصية تحت بتقول بالظبط مين بيشوف إيه. وتقدر تمسح حسابك في أي وقت.|Chaque personne de ton équipe ne voit que ce dont elle a besoin. Ton coach de vie ne voit jamais tes réponses santé ni tes mesures. La page Confidentialité, ci-dessous, dit exactement qui voit quoi. Tu peux supprimer ton compte à tout moment.|Cada persona de tu equipo ve solo lo que necesita. Tu coach de vida nunca ve tus respuestas de salud ni tus medidas. Privacidad, abajo, dice exactamente quién ve qué. Puedes borrar tu cuenta cuando quieras.
 how|How it works|بيشتغل إزاي|Comment ça marche|Cómo funciona
 wb|Welcome back|أهلاً برجوعك|Bon retour|Hola de nuevo
@@ -1133,7 +1251,7 @@ e_age|You need to be 13 or older to join.|لازم تكون 13 سنة أو أك�
 e_area|Write a few words, or tap one that sounds like you.|اكتب كلمتين، أو دوس على حاجة شبهك.|Écris quelques mots ou touche une proposition.|Escribe algo o toca una opción.
 e_slot|Pick a day and a time.|اختار يوم ووقت.|Choisis un jour et une heure.|Elige un día y una hora.
 </script>
-<script src="app.js?v=3.5.4"></script>
+<script src="app.js?v=3.6.0"></script>
 <script src="native.js"></script>
 </body>
 </html>
