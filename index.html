@@ -197,6 +197,7 @@ input:-webkit-autofill-and-obscured{-webkit-text-fill-color:light-dark(#16181d,#
 [data-pal=calm] .a_study{--c:#b5492f}[data-pal=calm] .a_fit{--c:#2f6b61}[data-pal=calm] .a_life{--c:#8f6a1a}[data-pal=calm] .a_habit{--c:#4a5568}[data-pal=calm] .a_work{--c:#b5492f}[data-pal=calm] .wat .a_life{--c:#3a6b8a}[data-pal=calm] .chw b{font-size:18px}
 [data-pal=calm] .entry :is(input:not([type=checkbox]),select,textarea),[data-pal=calm] .entry .ph .sh{background-color:light-dark(#f5ecdf,#0f1a17)!important}[data-pal=calm] .entry .chip:not([aria-pressed=true]){background:light-dark(#f5ecdf,#0f1a17)}[data-pal=calm] .entry{--fill:light-dark(#f5ecdf,#0f1a17)}
 [data-pal=graphite] .go,[data-pal=calm] .go{background:var(--go);color:var(--gotx)}.wkc>.row:first-child{justify-content:space-between}
+/* 3.7.0 */.cis1{display:grid;gap:8px;justify-items:start}.cis1 h2{font-size:30px}.cis1 p{font-size:18px}.nav .tx small{white-space:normal}.entry .et .lap .ini svg{width:44px;height:44px}
 /* 3.6.0 */
 .cartb .i{width:24px;height:24px;flex:none}.wgs .chip:has(bdi){font-size:15.500px}.stp [data-a=exwt][aria-checked=true]>span:last-child{text-decoration:none!important;color:inherit!important;opacity:1!important}
 .wbar{height:14px;border-radius:8px}.wbar i{background:#2f6fde;border-radius:8px;transition:width .25s}.wsz{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.wsz button{display:grid;justify-items:center;gap:2px;padding:10px 2px 8px;border-radius:14px;background:var(--soft);border:2px solid transparent}.wsz button[aria-pressed=true]{border-color:var(--act);background:var(--card)}.wsz svg{width:27px;height:38px;fill:none;stroke:currentColor;stroke-width:1.600;stroke-linejoin:round}.wsz .wf{fill:#2f6fde;stroke:none;opacity:.85}.wsz b{font-size:14px;font-weight:600}.wsz small{font-size:12px;color:var(--mut);font-weight:400;white-space:nowrap}
@@ -1085,7 +1086,30 @@ su3|What's your phone number?|رقم تليفونك كام؟|Quel est ton numér
 su4|When were you born?|اتولدت إمتى؟|Quand es-tu né(e) ?|¿Cuándo naciste?
 su4b|You need to be 13 or older.|لازم تكون 13 سنة أو أكبر.|Il faut avoir 13 ans ou plus.|Debes tener 13 años o más.
 hi1|You're in|حسابك جاهز|C'est fait|Ya estás dentro
-hi2|Next, a few questions, then you book your first call. It's 45 minutes, and it's free.|دلوقتي كام سؤال، وبعدها تحجز أول مكالمة. 45 دقيقة ومجاناً.|Encore quelques questions, puis tu réserves ton premier appel. 45 minutes, gratuites.|Ahora unas preguntas y luego reservas tu primera llamada. Son 45 minutos y es gratis.
+hi2|Now pick the plan you want. After it, a few questions and your first call. It's 45 minutes, and it's free.|دلوقتي اختار الخطة اللي عايزها. بعدها كام سؤال وأول مكالمة. 45 دقيقة ومجاناً.|Choisis maintenant ta formule. Ensuite, quelques questions et ton premier appel. 45 minutes, gratuites.|Ahora elige tu plan. Después, unas preguntas y tu primera llamada. Son 45 minutos y es gratis.
+rq_t|Ready to start?|جاهز تبدأ؟|On commence ?|¿Empezamos?
+rq_b|# short pages. Your team reads your answers before your first call.|# صفحات قصيرة. فريقك بيقرا إجاباتك قبل أول مكالمة.|# pages courtes. Ton équipe lit tes réponses avant ton premier appel.|# páginas cortas. Tu equipo lee tus respuestas antes de tu primera llamada.
+rq_go|Start the questions|ابدأ الأسئلة|Commencer les questions|Empezar las preguntas
+rq_life|Your life now|حياتك دلوقتي|Ta vie actuelle|Tu vida ahora
+rq_lifeb|What you do, and what you want to change|بتعمل إيه، وعايز تغيّر إيه|Ce que tu fais et ce que tu veux changer|Qué haces y qué quieres cambiar
+rq_body|Your health and goal|صحتك وهدفك|Ta santé et ton objectif|Tu salud y tu objetivo
+rq_bodyb|Conditions, medicines, height and weight|أمراض، أدوية، الطول والوزن|Maladies, médicaments, taille et poids|Enfermedades, medicinas, altura y peso
+rq_food|Your food|أكلك|Ton alimentation|Tu comida
+rq_foodb|What you eat now, and what you never eat|بتاكل إيه دلوقتي، وإيه اللي مابتاكلوش|Ce que tu manges, et ce que tu ne manges jamais|Qué comes ahora y qué no comes nunca
+rq_move|Your training|تمرينك|Ton entraînement|Tu entrenamiento
+rq_moveb|Home or gym, your days and any injury|البيت ولا الجيم، أيامك وأي إصابة|Maison ou salle, tes jours et tes blessures|Casa o gimnasio, tus días y cualquier lesión
+ci_soon|Coming soon|قريباً|Bientôt|Muy pronto
+ci_s1|You won't do this alone|مش هتعمل ده لوحدك|Tu ne seras pas seul(e)|No lo harás solo
+ci_s1b|UR Circle is a place inside the app where clients share what they did and cheer each other on.|UR Circle مكان جوه التطبيق، الناس بتشارك فيه اللي عملته وبتشجع بعضها.|UR Circle est un espace dans l'app où chacun partage ce qu'il a fait et encourage les autres.|UR Circle es un lugar dentro de la app donde todos comparten lo que hicieron y se animan.
+ci_s2|Post your day|انزّل يومك|Publie ta journée|Publica tu día
+ci_s2b|A photo or a few words, with your streak above it|صورة أو كلمتين، وفوقهم سلسلة أيامك|Une photo ou quelques mots, avec ta série au-dessus|Una foto o unas palabras, con tu racha encima
+ci_s3|Cheer others on|شجّع غيرك|Encourage les autres|Anima a los demás
+ci_s3b|Like and comment on their wins|اعمل لايك وعلّق على اللي حققوه|Aime et commente leurs réussites|Da me gusta y comenta sus logros
+ci_s4|Make friends|اعمل أصحاب|Fais-toi des amis|Haz amigos
+ci_s4b|Add each other, then chat here|ضيفوا بعض، واتكلموا هنا|Ajoutez-vous, puis discutez ici|Agréguense y conversen aquí
+ci_s5|You choose what shows|إنت بتختار إيه اللي يبان|Tu choisis ce qui se voit|Tú eliges qué se ve
+ci_s5b|Your plan, weight and coach chats never show|خطتك ووزنك وكلامك مع الكوتش عمرهم ما بيبانوا|Ta formule, ton poids et tes échanges avec le coach restent privés|Tu plan, tu peso y tus chats con el coach nunca se ven
+ci_s6|For clients aged 18 and over. It opens here by itself.|للي عندهم 18 سنة أو أكبر. هيفتح هنا لوحده.|Pour les clients de 18 ans et plus. Il s'ouvrira ici tout seul.|Para clientes mayores de 18. Se abrirá aquí solo.
 inv|Invite a friend|اعزم صاحبك|Inviter un ami|Invita a un amigo
 invt|I plan my days with UR Life Coach. The first call is free:|بنظم يومي مع UR Life Coach. أول مكالمة مجانية:|J'organise mes journées avec UR Life Coach. Le premier appel est gratuit :|Organizo mis días con UR Life Coach. La primera llamada es gratis:
 oned|1 day|يوم واحد|1 jour|1 día
@@ -1251,7 +1275,7 @@ e_age|You need to be 13 or older to join.|لازم تكون 13 سنة أو أك�
 e_area|Write a few words, or tap one that sounds like you.|اكتب كلمتين، أو دوس على حاجة شبهك.|Écris quelques mots ou touche une proposition.|Escribe algo o toca una opción.
 e_slot|Pick a day and a time.|اختار يوم ووقت.|Choisis un jour et une heure.|Elige un día y una hora.
 </script>
-<script src="app.js?v=3.6.0"></script>
+<script src="app.js?v=3.7.0"></script>
 <script src="native.js"></script>
 </body>
 </html>
